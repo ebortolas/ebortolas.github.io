@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14201b">
+<title>Christmas songs – lyrics</title>
+<style>
+  :root{
+    --bg:#fbf8f3; --fg:#1d1d1b; --muted:#6f6a62; --card:#fff; --line:#e7e1d7;
+    --accent:#b3261e; --accent2:#1f6b4a; --note-bg:#fff4e0; --note-fg:#7a4b00; --bell-bg:#e6effc; --bell-fg:#1d4f99;
+    --fs:21px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#111816; --fg:#f2efe9; --muted:#9aa39e; --card:#18221f; --line:#26332e;
+      --accent:#ff7a6e; --accent2:#7fd1a6; --note-bg:#2b2416; --note-fg:#f3c77a; --bell-bg:#16233a; --bell-fg:#9cc2ff; }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:var(--fs);line-height:1.5;padding-bottom:env(safe-area-inset-bottom)}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+    padding:calc(8px + env(safe-area-inset-top)) 12px 8px;display:flex;align-items:center;gap:8px}
+  header h1{font-size:17px;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  button{font:inherit;font-size:16px;color:var(--fg);background:var(--card);border:1px solid var(--line);
+    border-radius:10px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer}
+  button[aria-pressed="true"]{background:var(--accent2);border-color:var(--accent2);color:#fff}
+  main{max-width:680px;margin:0 auto;padding:12px 16px 40px}
+  /* index */
+  .list{list-style:none;margin:8px 0;padding:0}
+  .list a{display:flex;gap:14px;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line);
+    color:inherit;text-decoration:none}
+  .list .n{color:var(--muted);font-variant-numeric:tabular-nums;min-width:1.6em;text-align:right;font-size:.85em}
+  .list .t{font-weight:600;flex:1}
+  .list .a{display:block;font-weight:400;color:var(--muted);font-size:.7em}
+  .tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:99px;border:1px solid currentColor;color:var(--muted);white-space:nowrap}
+  .tag.yes{color:var(--accent2)} .tag.bonus{color:var(--accent)}
+  .bisbtn{display:block;margin:22px auto 6px;min-width:140px;font-weight:700;letter-spacing:.06em;color:var(--accent);border-color:var(--accent)}
+  .hint{color:var(--muted);font-size:15px}
+  /* song */
+  .song h2{font-size:1.4em;line-height:1.2;margin:8px 0 2px}
+  .song .by{color:var(--muted);font-size:.75em;margin:0 0 12px}
+  .intro{font-size:.72em;color:var(--note-fg);background:var(--note-bg);border-radius:10px;padding:10px 12px;margin:0 0 16px;white-space:pre-line}
+  .part{margin:0 0 22px}
+  .lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+  .lyr{white-space:pre-line;font-weight:500}
+  .inst{color:var(--muted);font-style:italic}
+  .note{font-size:.68em;color:var(--note-fg);background:var(--note-bg);border-radius:8px;padding:4px 10px;margin:6px 6px 0 0;white-space:pre-line;display:inline-block}
+  .note.bell{background:var(--bell-bg);color:var(--bell-fg)}
+  body.nonotes .note, body.nonotes .intro, body.nonotes .part.instr{display:none}
+  nav.pn{display:flex;gap:10px;margin-top:28px}
+  nav.pn a{flex:1;display:block;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--card);
+    color:inherit;text-decoration:none;font-size:15px;line-height:1.3}
+  nav.pn a.next{text-align:right}
+  nav.pn small{display:block;color:var(--muted);font-size:12px}
+</style>
+</head>
+<body>
+<header>
+  <button id="home" aria-label="All songs">☰</button>
+  <h1 id="ttl">Christmas songs</h1>
+  <button id="smaller" aria-label="Smaller text">A−</button>
+  <button id="bigger" aria-label="Bigger text">A+</button>
+  <button id="notes" aria-pressed="true" aria-label="Show band notes">♪</button>
+</header>
+<main id="app"></main>
+<script>
+const SONGS = [{"title": "Santa Claus is coming to town", "intro": ["The band plays the Mariah Carey version, but removing one line at the end of each verse.\nVocalists sing \"classical version\"."], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Piano starts"], "bells": []}, {"label": "Verse", "lyrics": "You better watch out, you better not cry\nBetter not pout, I'm tellin' you why\nSanta Claus is comin' to town", "notes": ["All band plays..."], "bells": ["End of verse: 2 hits"]}, {"label": "Verse", "lyrics": "He's making a list, he's checkin' it twice\nHe's gonna find out who's naughty or nice\nSanta Claus is comin' to town", "notes": [], "bells": ["End of verse: 2 hits"]}, {"label": "Bridge", "lyrics": "He sees you when you're sleeping\nHe knows when you're awake\nHe knows if you been bad or good\nSo be good for goodness sake", "notes": [], "bells": ["End of verse: 2 hits"]}, {"label": "", "lyrics": "Oh, you better watch out, you better not cry\nBetter not pout, I'm tellin' you why\nSanta Claus is comin' to town", "notes": [], "bells": ["End of verse: 2 hits"]}, {"label": "Verse", "lyrics": "", "notes": ["Instrumental (piano solo)"], "bells": ["Throughout the instrumental solo"]}, {"label": "Bridge", "lyrics": "The kids in girl and boy land\nWill have a jubilee\nThey're gonna build a toy land\nAll around the Christmas tree", "notes": [], "bells": ["End of verse: 2 hits"]}, {"label": "Verse", "lyrics": "So you better watch out, you better not cry\nBetter not pout, I'm tellin' you why\nSanta Claus is comin'\nSanta Claus is comin'\nSanta Claus is comin' to town", "notes": [], "bells": ["2 hits after each “Santa Claus is coming\""]}, {"label": "Outro", "lyrics": "", "notes": ["Sol, La[bemolle] sol"], "bells": []}], "artist": "Mariah Carey", "status": "YES"}, {"title": "Let it snow", "intro": ["I'm not sure which version we are playing...\nVocalists sing classical version (Dean Martin)"], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Piano (Dean Martin)"], "bells": []}, {"label": "Verse", "lyrics": "Oh, the weather outside is frightful\nBut the fire is so delightful\nAnd since we've no place to go\nLet it snow, let it snow, let it snow", "notes": [], "bells": ["End of each verse: 2 hits"]}, {"label": "Verse", "lyrics": "It doesn't show signs of stopping\nAnd I've brought some corn for popping\nThe lights are turned way down low\nLet it snow, let it snow, let it snow", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "When we finally kiss goodnight\nHow I hate going out in the storm\nBut if you really hold me tight\nAll the way home, I'll be warm", "notes": [], "bells": []}, {"label": "Bridge", "lyrics": "Oh, the fire is slowly dying\nAnd my dear, we're still goodbye-ing\nAs long as you love me so\nLet it snow, let it snow, let it snow", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "", "notes": ["Trombone (?) solo"], "bells": []}, {"label": "Bridge", "lyrics": "When we finally kiss goodnight\nHow I hate going out in the storm\nBut if you really hold me tight\nAll the way home, I'll be warm", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "The fire is slowly dying\nAnd my dear, I'm still goodbye-ing\nAs long as you love me so\nLet it snow, let it snow, let it snow", "notes": ["half tune up from here on"], "bells": []}, {"label": "Outro", "lyrics": "", "notes": ["instrumental"], "bells": []}], "artist": "Various", "status": "YES"}, {"title": "Happy", "intro": [], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Cajon drum"], "bells": []}, {"label": "Verse", "lyrics": "It might seem crazy what I am 'bout to say\nSunshine, she's here you can take a break\nI'm a hot air balloon that could go to space\nWith the air, like I don't care, baby, by the way", "notes": [], "bells": []}, {"label": "Chorus", "lyrics": "(Because I'm happy)\nClap along if you feel like a room without a roof\n(Because I'm happy)\nClap along if you feel like happiness is the truth\n(Because I'm happy)\nClap along if you know what happiness is to you\n(Because I'm happy)\nClap along if you feel like that's what you wanna do", "notes": ["Upbeat clapping"], "bells": []}, {"label": "Verse", "lyrics": "Here come bad news, talking this and that\nWell, give me all you got and don't hold back\nWell, I should probably warn you, I'll be just fine\nNo offense to you, don't waste your time, here's why", "notes": [], "bells": []}, {"label": "Chorus", "lyrics": "(Because I'm happy)\nClap along if you feel like a room without a roof\n(Because I'm happy)\nClap along if you feel like happiness is the truth\n(Because I'm happy)\nClap along if you know what happiness is to you\n(Because I'm happy)\nClap along if you feel like that's what you wanna do", "notes": ["Upbeat clapping"], "bells": []}, {"label": "Bridge 1", "lyrics": "(Happy) Bring me down, can't nothin'\n(Happy) bring me down, my level's too high\n(Happy) to bring me down, can't nothin'\n(Happy) bring me down, I said", "notes": ["Upbeat clapping (2x)"], "bells": []}, {"label": "Bridge 2", "lyrics": "(Happy, happy, happy, happy) to bring me down, can't nothin'\n(Happy, happy, happy, happy), bring me down, my level's too high\n(Happy, happy, happy, happy) to bring me down, can't nothin'\n(Happy, happy) bring me down, I said", "notes": ["Upbeat clapping (2x)"], "bells": []}, {"label": "Chorus", "lyrics": "(Because I'm happy)\nClap along if you feel like a room without a roof\n(Because I'm happy)\nClap along if you feel like happiness is the truth\n(Because I'm happy)\nClap along if you know what happiness is to you\n(Because I'm happy)\nClap along if you feel like that's what you wanna do", "notes": ["Backing vocals start before the bridge above ends\n\nUpbeat clapping"], "bells": []}, {"label": "Bridge 2", "lyrics": "(Happy, happy, happy, happy) to bring me down, can't nothin'\n(Happy, happy, happy, happy), bring me down, my level's too high\n(Happy, happy, happy, happy) to bring me down, can't nothin'\n(Happy, happy) bring me down, I said", "notes": ["Upbeat clapping (2x)"], "bells": []}, {"label": "Chorus", "lyrics": "(Because I'm happy)\nClap along if you feel like a room without a roof\n(Because I'm happy)\nClap along if you feel like happiness is the truth\n(Because I'm happy)\nClap along if you know what happiness is to you\n(Because I'm happy)\nClap along if you feel like that's what you wanna do", "notes": ["Backing vocals start before the bridge above ends\n\nUpbeat clapping"], "bells": []}, {"label": "Outro", "lyrics": "", "notes": [], "bells": []}], "artist": "Pharrel Willliams", "status": "YES"}, {"title": "Rockin' around the Christmas Tree", "intro": [], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Instrumental"], "bells": []}, {"label": "Verse", "lyrics": "Rockin' around the Christmas tree\nAt the Christmas party hop\nMistletoe hung where you can see\nEvery couple tries to stop", "notes": [], "bells": ["Throughout the song."]}, {"label": "Verse", "lyrics": "Rockin' around the Christmas tree\nLet the Christmas spirit ring\nLater, we'll have some pumpkin pie\nAnd we'll do some caroling", "notes": [], "bells": []}, {"label": "Bridge", "lyrics": "You will get a sentimental feelin' when you hear\nVoices singing \"Let's be jolly\"\nDeck the halls with boughs of holly", "notes": [], "bells": ["On “Deck the halls”: 1 hit"]}, {"label": "Verse", "lyrics": "Rockin' around the Christmas tree\nHave a happy holiday\nEveryone dancin' merrily \nin the new old-fashioned way", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "", "notes": ["Instrumental (Trumpet/Trombone)"], "bells": []}, {"label": "Verse", "lyrics": "", "notes": ["Instrumental (Trumpet/Trombone)"], "bells": []}, {"label": "Bridge", "lyrics": "You will get a sentimental feeling when you hear\nVoices singing \"Let's be jolly\"\nDeck the halls with boughs of holly", "notes": [], "bells": ["On “Deck the halls”: 1 hit"]}, {"label": "Verse", "lyrics": "Rockin' around the Christmas tree\nHave a happy holiday\nEveryone dancin' merrily \nin the new old-fashioned way", "notes": ["Last line well-paced (keep the final \"A\" for the outro)"], "bells": ["Final line: 1 hit per word"]}, {"label": "Outro", "lyrics": "", "notes": ["Instrumental (Trumpet/Trombone)"], "bells": []}], "artist": "Brenda Lee", "status": "YES"}, {"title": "Joy to the world", "intro": [], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Instrumental"], "bells": []}, {"label": "Verse", "lyrics": "Joy to the world! the Lord is come;\nLet earth receive her King;\nLet every heart prepare him room,\nAnd heaven and nature sing,\nAnd heaven and nature sing,\nAnd heaven, and heaven, and nature sing.", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "Joy to the world! the Saviour reigns;\nLet men their songs employ;\nWhile fields and floods, rocks, hills, and plains\nRepeat the sounding joy,\nRepeat the sounding joy,\nRepeat, repeat the sounding joy.", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "", "notes": ["Instrumental: bass progression and tuning up"], "bells": []}, {"label": "Verse", "lyrics": "No more let sins and sorrows grow,\nNor thorns infest the ground;\nHe comes to make His blessings flow\nFar as the curse is found,\nFar as the curse is found,\nFar as, far as, the curse is found.", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "He rules the world with truth and grace,\nAnd makes the nations prove\nThe glories of His righteousness,\nAnd wonders of His love,\nAnd wonders of His love,\nAnd wonders, wonders, of His love.", "notes": [], "bells": []}, {"label": "Outro", "lyrics": "", "notes": ["(just slowing down the last line)"], "bells": []}], "artist": "Handel/nat king cole", "status": "YES"}, {"title": "Don't stop me now", "intro": [], "parts": [{"label": "Intro", "lyrics": "Tonight, I'm gonna have myself\nA real good time, I feel alive\nAnd the world, I'll turn it inside out, yeah\nI'm floating around in ecstasy, so\nDon't stop me now\nDon't stop me\n'Cause I'm having a good time, having a good time", "notes": ["Only piano"], "bells": []}, {"label": "Verse", "lyrics": "I'm a shooting star leaping through the sky like a tiger\nDefying the laws of gravity\nI'm a racing car, passing by like Lady Godiva\nI'm gonna go, go, go, there's no stopping me", "notes": [], "bells": []}, {"label": "Pre-chorus", "lyrics": "I'm burnin' through the sky, yeah\n200 degrees, that's why they call me Mister Fahrenheit\nI'm travelling at the speed of light\nI wanna make a supersonic man out of you", "notes": [], "bells": []}, {"label": "Chorus", "lyrics": "Don't stop me now \nI'm having such a good time, I'm having a ball\nDon't stop me now\nif you wanna have a good time just give me a call\n(Don't stop me now) 'cause I'm having a good time\n(Don't stop me now) yes, I'm havin' a good time\nI don't wanna stop at all, yeah", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "I'm a rocket ship on my way to Mars on a collision course\nI am a satellite, I'm out of control\nI'm a sex machine ready to reload like an atom bomb\nAbout to whoa-oh, whoa-oh, oh, explode", "notes": [], "bells": []}, {"label": "Pre-chorus", "lyrics": "I'm burnin' through the sky, yeah\n200 degrees, that's why they call me Mister Fahrenheit\nI'm travelling at the speed of light\nI wanna make a supersonic woman of you", "notes": [], "bells": []}, {"label": "Bridge", "lyrics": "(Don't stop me, don't stop me, don't stop me) Hey, hey, hey\n(Don't stop me, don't stop me, ooh, ooh, ooh) I like it\n(Don't stop me, don't stop me, hey, alright) Have a good time, good time\n(Don't stop me, don't stop me) Woah\nLet loose, honey, alright", "notes": [], "bells": []}, {"label": "Pre-chorus", "lyrics": "Oh, I'm burnin' through the sky, yeah\n200 degrees, that's why they call me Mister Fahrenheit, hey\nI'm travelling at the speed of light\nI wanna make a supersonic man out of you (hey, hey)", "notes": [], "bells": []}, {"label": "Chorus", "lyrics": "Don't stop me now\nI'm havin' such a good time, I'm havin' a ball\nDon't stop me now\n(Ooh) If you wanna have a good time (Alright), just give me a call\n(Don't stop me now) 'Cause I'm havin' a good time (Hey, hey)\n(Don't stop me now) Yes, I'm havin' a good time\nI don't wanna stop at all", "notes": [], "bells": []}, {"label": "Outro", "lyrics": "Ah, da-da-da-da- da-da-ah-ah\nAh-da-da, ah-ah-ah\nAh, da-da, da-da-da-da-ah-ah\nOoh, ooh-ooh, ooh-ooh", "notes": [], "bells": []}], "artist": "Queen", "status": "YES"}, {"title": "Deck the halls", "intro": [], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Piano"], "bells": []}, {"label": "Verse 1", "lyrics": "Deck the halls with boughs of holly\nFa-la-la-la-la, la-la-la-la\n'Tis the season to be jolly\nFa-la-la-la-la, la-la-la-la\nDon we now our gay apparel\nFa-la-la, la-la-la, la-la-la\nTroll the ancient Yule-tide carol\nFa-la-la-la-la, la-la-la-la", "notes": ["Classic"], "bells": ["Sleigh bells only during the fast section"]}, {"label": "Verse 2", "lyrics": "See the blazing Yule before us\nFa-la-la-la-la, la-la-la-la\nStrike the harp and join the chorus\nFa-la-la-la-la, la-la-la-la\nFollow me in merry measure\nFa-la-la, la-la-la, la-la-la\nWhile I tell of Yule-tide treasure\nFa-la-la-la-la, la-la-la-la", "notes": ["Guitar reggae"], "bells": []}, {"label": "Verse 3", "lyrics": "Fast away the old year passes\nFa-la-la-la-la, la-la-la-la\nHail the new year, lads and lasses\nFa-la-la-la-la, la-la-la-la\nSing we joyous, all together\nFa-la-la, la-la-la, la-la-la\nHeedless of the wind and weather\nFa-la-la-la-la, la-la-la-la", "notes": ["Drums approaching punk version"], "bells": []}, {"label": "", "lyrics": "", "notes": ["Filippo drum's beats"], "bells": []}, {"label": "Verse 1", "lyrics": "(see above)", "notes": ["Punk/Ska"], "bells": []}, {"label": "Verse 2", "lyrics": "(see above)", "notes": ["Punk/Ska"], "bells": []}, {"label": "", "lyrics": "Fa-la-la-la-la, la-la-la-la", "notes": [], "bells": []}, {"label": "", "lyrics": "Fa-la-la-la-la, la-la-la-la", "notes": ["slowed down"], "bells": []}], "artist": "Various", "status": "YES"}, {"title": "Jingle bells rock", "intro": [], "parts": [{"label": "Intro", "lyrics": "", "notes": ["Instrumental (guitar)"], "bells": []}, {"label": "Verse", "lyrics": "Jingle bell, jingle bell, jingle bell rock\nJingle bells swing and jingle bells ring\nSnowin' and blowin' up bushels of fun\nNow the jingle hop has begun", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "Jingle bell, jingle bell, jingle bell rock\nJingle bells chime in jingle bell time\nDancin' and prancin' in Jingle Bell Square\nIn the frosty air", "notes": [], "bells": []}, {"label": "Bridge", "lyrics": "What a bright time, it's the right time\nTo rock the night away\nJingle bell time is a swell time\nTo go glidin' in a one-horse sleigh", "notes": [], "bells": []}, {"label": "Verse 2", "lyrics": "Giddy-up jingle horse, pick up your feet\nJingle around the clock\nMix and a-mingle in the jinglin' feet\nThat's the jingle bell rock", "notes": [], "bells": []}, {"label": "Verse", "lyrics": "Jingle bell, jingle bell, jingle bell rock\nJingle bells chime in jingle bell time\nDancin' and prancin' in Jingle Bell Square\nIn the frosty air", "notes": [], "bells": []}, {"label": "Bridge", "lyrics": "What a bright time, it's the right time\nTo rock the night away\nJingle bell time is a swell time\nTo go glidin' in a one-horse sleigh", "notes": [], "bells": []}, {"label": "Verse 2", "lyrics": "Giddy-up jingle horse, pick up your feet\nJingle around the clock\nMix and a-mingle in the jinglin' feet\nThat's the jingle bell", "notes": [], "bells": []}, {"label": "Outro", "lyrics": "That's the jingle bell\nThat's the jingle bell rock", "notes": [], "bells": []}], "artist": "Bobby Helms", "status": "BONUS"}];
+const app = document.getElementById('app'), ttl = document.getElementById('ttl');
+const store = { get(k,d){ try{ const v=localStorage.getItem(k); return v===null?d:JSON.parse(v);}catch(e){return d;} },
+                set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} } };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const tag = st => { const s=(st||'').toUpperCase(); if(!s) return '';
+  const cls = s==='YES'?'yes':s==='BONUS'?'bonus':''; return `<span class="tag ${cls}">${esc(s==='YES'?'In set':s.toLowerCase())}</span>`; };
+
+let fs = store.get('fs', 21), notes = store.get('notes', true);
+function applyPrefs(){
+  document.documentElement.style.setProperty('--fs', fs+'px');
+  document.body.classList.toggle('nonotes', !notes);
+  document.getElementById('notes').setAttribute('aria-pressed', notes);
+}
+document.getElementById('bigger').onclick = () => { fs=Math.min(34,fs+2); store.set('fs',fs); applyPrefs(); };
+document.getElementById('smaller').onclick = () => { fs=Math.max(15,fs-2); store.set('fs',fs); applyPrefs(); };
+document.getElementById('notes').onclick = () => { notes=!notes; store.set('notes',notes); applyPrefs(); };
+document.getElementById('home').onclick = () => { location.hash=''; };
+
+let showBis = false;
+const isBis = s => (s.status||'').toUpperCase()==='BONUS';
+const label = i => isBis(SONGS[i]) ? 'Bis' : String(SONGS.slice(0,i+1).filter(x=>!isBis(x)).length);
+function renderIndex(){
+  ttl.textContent = 'Christmas songs';
+  const row = i => { const s=SONGS[i]; return `
+    <li><a href="#${i+1}"><span class="n">${label(i)}</span>
+      <span class="t">${esc(s.title)}${s.artist?`<span class="a">${esc(s.artist)}</span>`:''}</span></a></li>`; };
+  const main = SONGS.map((s,i)=>i).filter(i=>!isBis(SONGS[i]));
+  const bis = SONGS.map((s,i)=>i).filter(i=>isBis(SONGS[i]));
+  app.innerHTML = `<ul class="list">${main.map(row).join('')}</ul>
+    ${bis.length ? (showBis ? `<ul class="list">${bis.map(row).join('')}</ul>`
+                            : `<button class="bisbtn" id="bis">BIS</button>`) : ''}
+    <p class="hint">Tap a song. A− / A+ change the text size, ♪ shows or hides the band notes.</p>`;
+  const b = document.getElementById('bis');
+  if (b) b.onclick = () => { showBis = true; renderIndex(); };
+}
+function renderSong(i){
+  const s = SONGS[i]; if (isBis(s)) showBis = true; ttl.textContent = `${label(i)}. ${s.title}`;
+  const parts = s.parts.map(p=>{
+    const instr = !p.lyrics;
+    return `<div class="part${instr?' instr':''}">
+      ${p.label?`<div class="lbl">${esc(p.label)}</div>`:''}
+      ${p.lyrics?`<div class="lyr">${esc(p.lyrics)}</div>`:`<div class="inst">— instrumental —</div>`}
+      ${p.notes.map(n=>`<div class="note">${esc(n)}</div>`).join('')}
+      ${(p.bells||[]).map(n=>`<div class="note bell">${esc(n)}</div>`).join('')}
+    </div>`; }).join('');
+  const prev = SONGS[i-1], next = (SONGS[i+1] && (!isBis(SONGS[i+1]) || showBis)) ? SONGS[i+1] : null;
+  app.innerHTML = `<article class="song">
+    <h2>${esc(s.title)}</h2>${s.artist?`<p class="by">${esc(s.artist)}</p>`:''}
+    ${s.intro.length?`<div class="intro">${esc(s.intro.join('\n'))}</div>`:''}
+    ${parts}
+    <nav class="pn">
+      ${prev?`<a href="#${i}"><small>← Previous</small>${esc(prev.title)}</a>`:'<span style="flex:1"></span>'}
+      ${next?`<a class="next" href="#${i+2}"><small>${isBis(next)?'Bis →':'Next →'}</small>${esc(next.title)}</a>`:'<span style="flex:1"></span>'}
+    </nav></article>`;
+}
+function route(){
+  const n = parseInt(location.hash.slice(1),10);
+  if (n>=1 && n<=SONGS.length) renderSong(n-1); else renderIndex();
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+applyPrefs(); route();
+</script>
+</body>
+</html>
