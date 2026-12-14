@@ -121,7 +121,7 @@
   <h1 id="ttl">Christmas songs</h1>
   <button id="smaller" aria-label="Smaller text">A−</button>
   <button id="bigger" aria-label="Bigger text">A+</button>
-  <button id="notes" aria-pressed="true" aria-label="Show band notes">♪</button>
+  <button id="notes" aria-pressed="false" aria-label="Show band notes">♪</button>
   <button id="chords" aria-pressed="false" aria-label="Show piano chords">🎹</button>
 </header>
 <main id="app"></main>
@@ -152,7 +152,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 const tag = st => { const s=(st||'').toUpperCase(); if(!s) return '';
   const cls = s==='YES'?'yes':s==='BONUS'?'bonus':''; return `<span class="tag ${cls}">${esc(s==='YES'?'In set':s.toLowerCase())}</span>`; };
 
-let fs = store.get('fs', 21), notes = store.get('notes', true), chords = store.get('chords', false);
+let fs = store.get('fs', 21), notes = store.get('notes', false), chords = store.get('chords', false);
 function applyPrefs(){
   document.documentElement.style.setProperty('--fs', fs+'px');
   document.body.classList.toggle('nonotes', !notes);
