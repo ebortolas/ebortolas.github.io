@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SmartMarmotta</title>
+<meta name="theme-color" content="#4a2713">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;700;800&family=Grenze+Gotisch:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--neve:#f8f3e8;--legno:#8a4e22;--noce:#4a2713;--ink:#2b1709;--rosso:#b3172b;--brace:#ffb52e;--t:#2c4f9e;
+--quadri:conic-gradient(#0000 75%,#b3172b 0) 0 0/28px 28px,linear-gradient(90deg,#b3172b80 50%,#0000 0) 0 0/28px 28px,linear-gradient(#b3172b80 50%,#0000 0) 0 0/28px 28px,#fbf3e4;
+--assi:repeating-linear-gradient(0deg,#0000 0 70px,#3a1c0bcc 70px 73px,#d79a5a55 73px 75px),repeating-linear-gradient(1deg,#0000 0 9px,#3a1c0b1c 9px 10px),linear-gradient(90deg,#7c431b,#92562a 28%,#84491f 61%,#8f5226)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--neve);color:var(--ink);font:500 17px/1.35 "Alegreya Sans","Trebuchet MS",sans-serif;overflow-x:clip}
+body[data-p=play]{background:var(--quadri)}
+h1,h2,p{margin:0}h1,h2{line-height:1.05;font-weight:800}h1{font-family:"Grenze Gotisch",Georgia,serif;font-weight:700}
+button,input,select{font:inherit;color:inherit}
+button{min-height:48px;border:0;border-radius:12px;padding:8px 18px;cursor:pointer;background:var(--noce);color:#fff;font-weight:800;touch-action:manipulation;box-shadow:inset 0 2px 0 #ffffff30,0 3px 0 #1e0d04}
+button.w{background:var(--neve);color:var(--ink);box-shadow:0 3px 0 #0005}button.l{background:none;color:inherit;text-decoration:underline;text-underline-offset:3px;padding:8px;box-shadow:none}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+[hidden]{display:none!important}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#q,.n,.ans{hyphens:auto;hyphenate-limit-chars:12 4 4}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#setup{min-height:100%;display:flex;flex-direction:column}
+#cima{position:relative;height:clamp(300px,48vh,460px);flex:none;overflow:hidden}
+#hero{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#cima div{position:relative;padding:16px 16px 0;color:#fff;text-align:center;text-shadow:0 2px 6px #1c2a55}
+#setup h1{font-size:clamp(34px,12vw,64px)}
+#setup form{display:grid;gap:14px;padding:18px 16px 32px;width:min(100%,520px);margin:0 auto}
+.team{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center}
+.team i{width:44px;height:44px;border-radius:50%;background:var(--t);box-shadow:inset 0 -5px 0 #0003}
+.team input,#target{width:100%;height:52px;border:3px solid var(--legno);border-radius:12px;background:#fff;padding:0 14px;font-size:18px}
+#err{color:var(--rosso);font-weight:700}
+@media(min-width:680px){#setup{display:grid;grid-template-columns:1.15fr 1fr}#cima{height:auto;min-height:560px}#setup form{align-self:center}#setup h1{font-size:min(64px,7vw)}}
+</style>
+<main id="setup">
+  <div id="cima"><svg id="hero" viewBox="0 0 400 320" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Una marmotta davanti a una baita nella neve al tramonto">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1c2a55"/><stop offset=".55" stop-color="#8b4f7c"/><stop offset=".85" stop-color="#f0986a"/></linearGradient><linearGradient id="sn" x2="0" y2="1"><stop stop-color="#e3e4f4"/><stop offset=".8" stop-color="#f8f3e8"/></linearGradient>
+<symbol id="mar" viewBox="98 100 124 126"><path d="M106 226c0-32 18-46 54-46s54 14 54 46z" fill="#8a5a33"/><path d="M134 226c0-22 8-32 26-32s26 10 26 32z" fill="#e0b27c"/><circle cx="126" cy="126" r="11" fill="#6b4224"/><circle cx="194" cy="126" r="11" fill="#6b4224"/><circle cx="127" cy="127" r="5.500" fill="#c98f63"/><circle cx="193" cy="127" r="5.500" fill="#c98f63"/><path d="M160 110c26 0 42 18 43 42 1 26-19 42-43 42s-44-16-43-42c1-24 17-42 43-42z" fill="#a06a3d"/><path d="M160 110c17 0 29 8 36 20-12-3-22-4-36-4s-24 1-36 4c7-12 19-20 36-20z" fill="#6b4224"/><ellipse cx="141" cy="170" rx="21" ry="17" fill="#e9c391"/><ellipse cx="179" cy="170" rx="21" ry="17" fill="#e9c391"/><rect x="151.500" y="178" width="8" height="15" rx="2" fill="#fff" stroke="#14122b" stroke-width="1.500"/><rect x="160.500" y="178" width="8" height="15" rx="2" fill="#fff" stroke="#14122b" stroke-width="1.500"/><path d="M160 164v9m-13 3c5 5 11 4 13-3 2 7 8 8 13 3" fill="none" stroke="#14122b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M150 155c0-6 20-6 20 0 0 5-6 10-10 10s-10-5-10-10z" fill="#14122b"/><circle cx="138" cy="144" r="6.500" fill="#14122b"/><circle cx="182" cy="144" r="6.500" fill="#14122b"/><circle cx="140" cy="141.500" r="2.200" fill="#fff"/><circle cx="184" cy="141.500" r="2.200" fill="#fff"/></symbol></defs>
+<path fill="url(#sky)" d="M-400-400H800V320H-400z"/><g fill="#fff"><circle cx="30" cy="24" r="1.2"/><circle cx="78" cy="60" r="0.9"/><circle cx="120" cy="18" r="1.4"/><circle cx="170" cy="50" r="1"/><circle cx="215" cy="22" r="1.2"/><circle cx="262" cy="58" r="0.9"/><circle cx="300" cy="14" r="1.3"/><circle cx="376" cy="70" r="1"/><circle cx="20" cy="92" r="1"/><circle cx="236" cy="88" r="0.8"/></g><circle cx="350" cy="98" r="15" fill="#fff3cf"/>
+<path d="M-400 240V170L-60 120 0 176l58-74 46 52 52-86 62 92 50-60 56 70 76-88 300 60v78z" fill="#6a5688"/><path d="m58 102 20 23-9-3-8 9-9-8-10 2zM156 68l24 36-12-6-9 10-11-9-13 8zM268 100l18 22-9-3-8 7-8-7-8 1zM400 82l18 22-10-4-9 9-10-7-8 5z" fill="#fff"/>
+<path d="M-400 250V210L30 186l70 34 90-44 80 40 70-36 460 40v40z" fill="#3f4270"/>
+<g transform="translate(34 250) scale(0.9)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#2b4a4a"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g><g transform="translate(92 246) scale(0.72)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#2b4a4a"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g><g transform="translate(318 246) scale(0.85)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#2b4a4a"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g><g transform="translate(372 252) scale(1)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#2b4a4a"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g>
+<path d="M-400 236Q0 226 120 246t280-8q200-20 400 0v400H-400z" fill="url(#sn)"/>
+<path d="M238 128h16v34h-16z" fill="#7d6a66"/><path d="M235 124h22v8h-22z" fill="#fff"/><path d="M247 118c-10-10 10-16 0-28s12-16 4-30" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="7" stroke-linecap="round"/>
+<rect x="150" y="196" width="124" height="11" rx="5.500" fill="#9a5b2b"/><rect x="150" y="204" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><rect x="150" y="207" width="124" height="11" rx="5.500" fill="#a8662f"/><rect x="150" y="215" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><rect x="150" y="218" width="124" height="11" rx="5.500" fill="#9a5b2b"/><rect x="150" y="226" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><rect x="150" y="229" width="124" height="11" rx="5.500" fill="#a8662f"/><rect x="150" y="237" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><rect x="150" y="240" width="124" height="11" rx="5.500" fill="#9a5b2b"/><rect x="150" y="248" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><rect x="150" y="251" width="124" height="11" rx="5.500" fill="#a8662f"/><rect x="150" y="259" width="124" height="3" rx="1.500" fill="#4a2713" opacity=".5"/><path d="M150 198l62-46 62 46z" fill="#8a4e22"/><path d="M206 176c0-7 6-7 6-1 0-6 6-6 6 1 0 4-6 9-6 9s-6-5-6-9z" fill="#ffd77a"/>
+<path d="M132 204l80-62 80 62-6 7-74-56-74 56z" fill="#5a2f12"/><path d="M130 201c18-18 52-46 82-68 30 22 64 50 82 68-6 6-10 0-15-3-6 6-12-6-20-9-6 2-10-9-18-11-8 0-13-13-29-20-16 7-21 20-29 20-8 2-12 13-18 11-8 3-14 15-20 9-5 3-9 9-15 3z" fill="#fff"/>
+<path d="M201 262v-40q11-10 22 0v40z" fill="#5a2f12"/><circle cx="218" cy="244" r="2" fill="#ffb52e"/><rect x="166" y="206" width="24" height="24" fill="#ffd77a"/><path d="M178 206v24M166 218h24" stroke="#5a2f12" stroke-width="2.500"/><rect x="157" y="204" width="8" height="28" fill="#b3172b"/><rect x="191" y="204" width="8" height="28" fill="#b3172b"/><rect x="162" y="231" width="32" height="5" fill="#5a2f12"/><circle cx="169" cy="230" r="3.500" fill="#e0405a"/><circle cx="178" cy="229" r="3.500" fill="#fff"/><circle cx="187" cy="230" r="3.500" fill="#e0405a"/><rect x="236" y="206" width="24" height="24" fill="#ffd77a"/><path d="M248 206v24M236 218h24" stroke="#5a2f12" stroke-width="2.500"/><rect x="227" y="204" width="8" height="28" fill="#b3172b"/><rect x="261" y="204" width="8" height="28" fill="#b3172b"/><rect x="232" y="231" width="32" height="5" fill="#5a2f12"/><circle cx="239" cy="230" r="3.500" fill="#e0405a"/><circle cx="248" cy="229" r="3.500" fill="#fff"/><circle cx="257" cy="230" r="3.500" fill="#e0405a"/>
+<path d="M-400 262Q60 252 200 264t600-8v400H-400z" fill="#f8f3e8"/><g transform="translate(8 286) scale(1.25)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#1f3d34"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g><g transform="translate(392 284) scale(1.15)"><path d="M-4 0h8v12h-8z" fill="#3a2012"/><path d="M0-78 17-48H9l15 24H14L29 0h-58l15-24h-10L-9-48h-8z" fill="#1f3d34"/><path d="M0-78 17-48c-6 4-9-2-13 2s-8 2-10-2-7 2-11 0zM-24-24c8 4 12-3 18 1s12 0 16-2 9 3 14 1L14-34h-28z" fill="#fff"/></g>
+<ellipse cx="92" cy="318" rx="52" ry="8" fill="#cfcfe4"/><use href="#mar" x="42" y="222" width="98" height="99"/><path d="M52 303q40 18 78-1l3 11q-42 18-84 0z" fill="#b3172b"/><path d="M112 308l14 2 2 20-13 1z" fill="#8f1122"/></svg><div><h1>SmartMarmotta</h1><p>Dieci risposte nascoste: fermatevi in tempo!</p></div></div>
+  <form id="form" novalidate>
+    <h2>Chi gioca?</h2>
+    <div id="names" style="display:grid;gap:10px"></div>
+    <div class="row"><button type="button" class="l" id="add">Aggiungi una squadra</button></div>
+    <label for="target">Fine della partita</label>
+    <select id="target"><option value="0">Quando volete voi</option><option value="15">Chi arriva a 15 punti</option><option value="25">Chi arriva a 25 punti</option><option value="40">Chi arriva a 40 punti</option></select>
+    <div class="row" id="deck"></div>
+    <p id="err" role="alert"></p>
+    <button id="start">Inizia la partita</button>
+    <div class="row"><button type="button" class="l" data-a="load">Riprendi con un codice</button><button type="button" class="l" data-a="rules">Come si gioca</button></div>
+  </form>
+</main>
+
+<style>
+#play{max-width:1100px;margin:auto;min-height:100%;display:flex;flex-direction:column;gap:10px}
+#testa{background:var(--noce);color:#fff;padding:4px 12px 12px;box-shadow:0 4px 0 #1e0d04}
+#bar{display:flex;align-items:center;gap:2px;font-size:16px}#bar b{flex:1;padding-left:4px;font-size:18px}#bar button{min-height:44px;font-size:16px}
+#testa :focus-visible{outline-color:#fff}
+#score{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sc{background:var(--neve);color:var(--ink);border-radius:10px;padding:5px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border:4px solid transparent}
+.sc.on{border-color:var(--brace)}
+.sc span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800;color:var(--t)}
+.sc strong{font-size:32px;line-height:1;grid-row:span 2}.sc small{font-size:14px}
+#board{background:var(--assi);border:5px solid var(--noce);border-radius:22px;box-shadow:0 7px 0 #1e0d04,0 12px 16px #0006,inset 0 2px 0 #ffffff30;padding:12px 6px 16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) minmax(0,1fr);grid-template-rows:repeat(4,minmax(99px,1fr));gap:4px 6px;flex:1 0 auto;width:calc(100% - 20px);max-width:640px;margin:0 auto 14px}
+#q small{font-size:clamp(12px,3.2vw,15px);font-weight:600;line-height:1.2}
+#q{align-content:center;gap:4px;grid-area:2/2/4/3;background:var(--neve);border-radius:26px;display:grid;place-items:center;text-align:center;padding:12px 6px;font-size:clamp(16px,4.5vw,25px);line-height:1.12;font-weight:800;box-shadow:0 5px 0 #3a1c0b,inset 0 0 0 4px var(--neve),inset 0 0 0 6px var(--rosso);margin:4px 0}
+.cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;color:#fff}
+.cell .n{font-size:clamp(14px,3.9vw,19px);line-height:1.05;font-weight:700;overflow-wrap:break-word;text-shadow:0 1px 2px #2b1709}
+.chip{width:clamp(56px,16vw,78px);height:clamp(56px,16vw,78px);min-height:0;padding:0;border-radius:50%;background:radial-gradient(circle,#3b3633 0 11%,#0d0b0a 12% 17%,#292523 18% 42%,#0d0b0a 43% 47%,#322d2a 48% 63%,#0d0b0a 64%);box-shadow:inset 0 2px 0 #ffffff40,0 5px 0 #0d0b0a,0 9px 8px #0006;flex:none}
+.chip:disabled{cursor:default}
+.chip.sel{outline:4px solid var(--brace);outline-offset:3px;background:radial-gradient(circle,#ffcf5c 0 11%,#0d0b0a 12% 17%,#292523 18% 42%,#ff8a1f 43% 47%,#322d2a 48% 63%,#0d0b0a 64%)}
+.ans{width:100%;min-height:clamp(56px,16vw,78px);border-radius:12px;background:var(--neve);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 3px;font-size:clamp(14px,3.9vw,19px);line-height:1.05;font-weight:800;box-shadow:inset 0 4px 0 #0002;overflow-wrap:break-word}
+.ans em{font-style:normal;font-size:14px;color:#fff;background:var(--t);border-radius:8px;padding:2px 9px;margin-top:4px}
+.ans.no{background:var(--rosso);color:#fff}.ans.no em{background:#fff;color:var(--rosso)}
+.ans.left{background:#e8cfa4}
+.new{animation:pop .3s ease-out}@keyframes pop{from{transform:scale(.6)}60%{transform:scale(1.06)}}
+#panel{position:sticky;bottom:0;background:var(--t);color:#fff;padding:12px 16px max(14px,env(safe-area-inset-bottom));border-top:5px solid var(--neve);display:grid;gap:8px;align-content:center;box-shadow:0 -4px 10px #0004}
+#panel h2{font-size:23px;overflow-wrap:anywhere}#panel .row button{flex:1 1 130px}
+#panel.end{background:var(--noce)}#panel.end button:not(.w){background:var(--brace);color:var(--ink)}
+#panel :focus-visible{outline-color:#fff}
+@media(min-width:900px){#play{display:grid;grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto 1fr;gap:16px 24px;padding:16px}#testa{grid-area:1/2;border-radius:16px}#score{grid-template-columns:1fr}#board{grid-area:1/1/3/2;max-width:none;width:100%}#panel{grid-area:2/2;border:5px solid var(--neve);border-radius:16px;align-self:start;position:static}}
+</style>
+<main id="play" hidden>
+  <div id="testa"><div id="bar"></div><div id="score"></div></div><div id="board"></div><section id="panel" aria-live="polite"></section>
+</main>
+
+<style>
+#end{min-height:100%;display:grid;align-content:center;gap:18px;max-width:560px;margin:auto;padding:28px 16px}
+#end svg{width:170px;height:172px;margin:0 auto -8px}#end h1{font-size:46px;overflow-wrap:anywhere}
+#end .w{border:3px solid;box-shadow:none}.fin{display:grid;gap:4px}.fin div{background:var(--t);color:#fff;border-radius:16px;padding:10px 14px;min-width:72px;font-size:26px;font-weight:700}
+dialog{border:0;border-radius:16px;border-top:10px solid var(--legno);padding:20px 22px 24px;width:min(520px,calc(100% - 32px));background:#fff;color:var(--ink)}
+dialog::backdrop{background:#1e0d04b3}dialog ol{padding-left:22px;display:grid;gap:8px;margin:14px 0 18px}
+</style>
+<main id="end" hidden></main>
+<dialog id="rules" aria-labelledby="rt"><h2 id="rt">Come si gioca</h2><ol>
+<li>Il mazzo ha sempre lo stesso ordine: una nuova partita continua dalla carta dopo l'ultima giocata.</li>
+<li>Ogni turno ha una domanda e dieci elementi. Inizia ogni volta una squadra diversa.</li>
+<li>Quando tocca a voi, scegliete un cerchio nero, dite la risposta ad alta voce e scopritela.</li>
+<li>Giusta: un punto provvisorio, poi tocca alla squadra dopo.</li>
+<li>Se la risposta è un anno, vale anche se ci andate vicino: il margine è scritto sulla carta.</li>
+<li>Sbagliata: perdete i punti di questo turno e ne uscite. Il totale non si tocca.</li>
+<li>Se non siete più sicuri, fermatevi: i punti sono salvi e gli altri continuano.</li>
+<li>Il turno finisce quando nessuna squadra è più in gioco o i cerchi sono tutti scoperti.</li>
+</ol><button data-a="close">Ho capito</button></dialog>
+<style>
+dialog p{margin:10px 0}.col{display:grid;gap:10px;margin-top:14px}dialog .w{border:3px solid;box-shadow:none}
+textarea{width:100%;height:112px;border:3px solid var(--ink);border-radius:16px;padding:10px;font:500 16px/1.3 ui-monospace,monospace;resize:none;word-break:break-all;background:#fff;color:inherit}
+</style>
+<dialog id="menu" aria-labelledby="mt"><h2 id="mt">Partita in pausa</h2><p id="conta"></p><div class="col"><button data-a="close">Continua a giocare</button><button class="w" data-a="code">Codice partita</button><button class="w" data-a="rules">Come si gioca</button><button class="w" data-a="finish">Chiudi e vai alla classifica</button></div></dialog>
+<dialog id="code" aria-labelledby="ct"><h2 id="ct">Codice partita</h2><p>Contiene tutta la partita com'è adesso: conservatelo e la riprendete quando volete, anche da un altro telefono. Se giocate ancora, copiatene uno nuovo.</p><textarea id="out" readonly aria-label="Codice partita"></textarea><p id="msg" role="status"></p><div class="col"><button id="copy">Copia il codice</button><button id="share" class="w" hidden>Invia il link della partita</button><button class="w" data-a="close">Chiudi</button></div></dialog>
+<dialog id="load" aria-labelledby="lt"><h2 id="lt">Riprendi una partita</h2><p>Incollate il codice, che inizia con DT1.</p><textarea id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Codice da incollare"></textarea><p id="prev" role="status"></p><div class="col"><button id="go" disabled>Riprendi</button><button class="w" data-a="close">Annulla</button></div></dialog>
+
+<script>{
+// Le domande stanno in domande.txt, divise per categoria
+const Q={},bad=[];
+function parse(txt){
+  let cat='',q=null;const all=[];
+  for(const r of txt.replace(/^\uFEFF/,'').split(/\r?\n/)){
+    const l=r.trim();if(!l)continue;
+    if(l[0]==='#'){cat=l.replace(/^#+\s*/,'');q=null}
+    else if(!cat)continue;
+    else if(l[0]==='>'){if(q)q.m=(l.match(/\d+/g)||[]).map(Number);if(q&&q.m.length!==1&&q.m.length!==3)delete q.m}
+    else if(/^[-–—•*]\s/.test(l)){const t=l.replace(/^\S\s+/,''),k=t.indexOf('=');if(q)q.e.push(k>0?[t.slice(0,k).trim(),t.slice(k+1).trim()]:[t,''])}
+    else all.push(q={q:l,cat,e:[]});
+  }
+  for(const x of all){
+    if(x.e.length!==10||x.e.some(([a,b])=>!a||!b)||Object.hasOwn(Q,x.q)){bad.push(x.q);continue}
+    x.vf=x.e.every(([,b])=>/^(vero|falso)$/i.test(b));
+    if(x.vf)x.e.forEach(p=>p[1]=p[1][0].toUpperCase());
+    Q[x.q]=x;
+  }
+}
+const COL=['#2c4f9e','#2f6b3c','#8a2b6a','#a04508'],POS=['1/1','1/2','1/3','2/3','3/3','4/3','4/2','4/1','3/1','2/1'],KEY='dieci-tondi-sito-1';
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const pt=n=>n===1?'1 punto':n+' punti';
+let S={phase:'setup',teams:[{n:'',tot:0},{n:'',tot:0}],target:0,used:[]},hist=[],fresh=-1,sure=false;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,hist}))}catch(e){}};
+const mark=()=>{hist.push(JSON.stringify(S));if(hist.length>15)hist.shift()};
+
+// Come un mazzo vero: mescolato una volta sola, ordine uguale per tutti i telefoni e per tutte le partite.
+// L'ordine dipende dal testo della domanda, quindi aggiungerne altre non sposta quelle già presenti.
+const MAZZO=20505;
+function order(){const p=k=>{let h=2166136261;for(const c of new TextEncoder().encode(MAZZO+Q[k].q.replace(/\u00ad/g,'')))h=Math.imul(h^c,16777619)>>>0;return h};return keys().map(k=>[p(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+function draw(){ // la prima carta non ancora giocata, anche nelle partite precedenti; finito il mazzo, si riparte dalla prima
+  const o=order();let k=o.find(k=>!S.used.includes(k));
+  if(k===undefined){S.used=[];k=o[0]}
+  S.qi=k;S.used.push(k);
+}
+const played=()=>keys().filter(k=>S.used.includes(k)).length;
+function newRound(){
+  S.round++;S.starter=(S.round-1)%S.teams.length;S.turn=S.starter;
+  S.cells=Array(10).fill(null);S.run=S.teams.map(()=>0);S.st=S.teams.map(()=>'in');S.sel=-1;S.shown=false;S.over=false;
+  draw();
+}
+function advance(){
+  S.sel=-1;S.shown=false;
+  if(S.st.every(x=>x!=='in')||S.cells.every(Boolean)){S.over=true;S.teams.forEach((t,i)=>t.tot+=S.run[i]);return}
+  do S.turn=(S.turn+1)%S.teams.length;while(S.st[S.turn]!=='in');
+}
+function judge(ok){
+  S.cells[S.sel]={t:S.turn,ok};fresh=S.sel;
+  if(ok)S.run[S.turn]++;else{S.run[S.turn]=0;S.st[S.turn]='out'}
+  advance();
+}
+// Con un traguardo la partita finisce a turno concluso, se in testa c'è una squadra sola
+function won(){const m=Math.max(...S.teams.map(t=>t.tot));return S.target&&m>=S.target&&S.teams.filter(t=>t.tot===m).length===1}
+
+const act={
+  rules(){act.close();$('rules').showModal()},menu(){$('conta').textContent=`Carte giocate dal mazzo: ${played()} su ${keys().length}.`;$('menu').showModal()},
+  code(){act.close();$('out').value=encode();$('msg').textContent='';$('share').hidden=!SITE||!navigator.share;$('code').showModal()},
+  load(){act.close();$('in').value='';preview();$('load').showModal()},
+  resume(){S.phase='play'},
+  reset(){if(sure)S.used=[];sure=!sure},
+  close(){document.querySelectorAll('dialog[open]').forEach(d=>d.close())},
+  finish(){act.close();S.phase='end'},
+  pick(i){if(S.over||S.shown||S.cells[i])return;S.sel=S.sel===+i?-1:+i},
+  cancel(){S.sel=-1},
+  show(){mark();S.shown=true;fresh=S.sel},
+  judge(v){if(!S.shown)mark();const ok=Q[S.qi].vf?Q[S.qi].e[S.sel][1]===v:v==='1';judge(ok)},
+  stop(){mark();S.st[S.turn]='stop';advance()},
+  skip(){S.sel=-1;draw()},
+  undo(){if(hist.length)S=JSON.parse(hist.pop())},
+  next(){hist=[];if(won())S.phase='end';else newRound()},
+  again(){hist=[];S.teams.forEach(t=>t.tot=0);S.round=0;S.phase='play';newRound()},
+  setup(){hist=[];S.phase='setup'},
+  del(i){S.teams.splice(i,1)}
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-a]');if(b?.dataset.a!=='reset')sure=false;if(!b)return;
+  act[b.dataset.a](b.dataset.v);
+  if(!['rules','menu','close','code','load'].includes(b.dataset.a))render(b.dataset.a);
+});
+
+function names(){
+  $('names').innerHTML=S.teams.map((t,i)=>`<div class="team" style="--t:${COL[i]}"><i></i><input id="n${i}" maxlength="20" autocomplete="off" aria-label="Nome della squadra ${i+1}" placeholder="Nome squadra ${i+1}" value="${esc(t.n)}">${S.teams.length>2?`<button type="button" class="l" data-a="del" data-v="${i}" aria-label="Togli la squadra ${i+1}">Togli</button>`:''}</div>`).join('');
+  const p=played(),n=keys().length;
+  $('deck').innerHTML=!n?'':`<span>${p===0?`Mazzo nuovo: ${n} carte.`:p>=n?'Mazzo finito: si riparte dalla prima carta.':`Mazzo: ${p} carte giocate su ${n}, si continua dalla prossima.`}</span>${p?`<button type="button" class="l" data-a="reset">${sure?'Sicuri? Toccate ancora':'Ricomincia dalla prima carta'}</button>`:''}`;
+  $('add').hidden=S.teams.length>=4;$('target').value=S.target;
+}
+$('names').addEventListener('input',e=>{S.teams[+e.target.id.slice(1)].n=e.target.value;$('err').textContent='';save()});
+$('target').addEventListener('change',e=>{S.target=+e.target.value;save()});
+$('add').addEventListener('click',()=>{S.teams.push({n:'',tot:0});render();$('n'+(S.teams.length-1)).focus()});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();const i=S.teams.findIndex(t=>!t.n.trim());
+  if(i>=0){$('err').textContent='Date un nome a ogni squadra.';$('n'+i).focus();return}
+  document.activeElement?.blur();S.teams.forEach(t=>t.n=t.n.trim());act.again();render('next');
+});
+
+const anni=k=>'±'+k+(k===1?' anno':' anni');
+const margTxt=m=>m?`<small>Vale con ${anni(m[0])}${m[1]?`, prima del ${m[1]} ±${m[2]}`:''}</small>`:'';
+const margOk=(m,a)=>{const y=+a;if(!m||!y)return '';const k=m[1]&&y<m[1]?m[2]:m[0];return `Vale dal ${y-k} al ${y+k}. `};
+function panel(){
+  const q=Q[S.qi],t=S.teams[S.turn],p=$('panel'),btn=(a,v,l,c='')=>`<button data-a="${a}" data-v="${v}" class="${c}">${l}</button>`;
+  p.className=S.over?'end':'';p.style.setProperty('--t',COL[S.turn]);
+  if(S.over){
+    const nx=S.teams[S.round%S.teams.length].n;
+    return `<h2>Turno finito</h2><p>${S.teams.map((t,i)=>`${esc(t.n)} +${S.run[i]}`).join(', ')}. ${won()?'Traguardo raggiunto!':'Ora inizia '+esc(nx)+'.'}</p><div class="row">${btn('next','',won()?'Vai alla classifica':'Prossimo turno')}</div>`;
+  }
+  if(S.sel<0)return `<h2>Tocca a ${esc(t.n)}</h2><p>Scegliete un cerchio nero${S.run[S.turn]?' o fermatevi':''}.</p><div class="row">${btn('stop','',S.run[S.turn]?'Ci fermiamo con '+pt(S.run[S.turn]):'Passiamo, senza punti','w')}</div>`;
+  const [n,a]=q.e[S.sel];
+  if(q.vf)return `<h2>${esc(n)}</h2><p>${esc(t.n)}, qual è la vostra risposta?</p><div class="row">${btn('judge','V','Vero')+btn('judge','F','Falso')+btn('cancel','','Cambia','w')}</div>`;
+  if(!S.shown)return `<h2>${esc(n)}</h2><p>${esc(t.n)}, dite la risposta ad alta voce.</p><div class="row">${btn('show','','Scopri')+btn('cancel','','Cambia','w')}</div>`;
+  return `<h2>${esc(n)}: ${esc(a)}</h2><p>${margOk(q.m,a)}L'avevate detta giusta?</p><div class="row">${btn('judge','1','Giusta','w')+btn('judge','0','Sbagliata')}</div>`;
+}
+function render(why){
+  save();
+  document.body.dataset.p=S.phase;
+  for(const id of['setup','play','end'])$(id).hidden=S.phase!==id;
+  if(why==='next'||why==='finish'||why==='again'||why==='setup')scrollTo(0,0);
+  if(S.phase==='setup')return names();
+  if(S.phase==='end'){
+    const r=S.teams.map((t,i)=>({...t,i})).sort((a,b)=>b.tot-a.tot),top=r.filter(t=>t.tot===r[0].tot);
+    $('end').innerHTML=`<svg aria-hidden="true"><use href="#mar"/></svg><h1>${top.length>1?'Pareggio!':'Vince '+esc(top[0].n)+'!'}</h1>`+r.map(t=>`<div class="fin" style="--t:${COL[t.i]}"><span>${esc(t.n)}</span><div style="width:${r[0].tot?t.tot/r[0].tot*100:0}%">${t.tot}</div></div>`).join('')+`<div class="row">${won()?'':'<button data-a="resume">Continua la partita</button><button class="w" data-a="code">Codice partita</button>'}<button ${won()?'':'class="w" '}data-a="again">Rivincita</button><button class="w" data-a="setup">Cambia squadre</button></div>`;
+    return;
+  }
+  const q=Q[S.qi],vf={V:'Vero',F:'Falso'};
+  $('bar').innerHTML=`<b>Turno ${S.round}</b>${S.cells.some(Boolean)||S.shown||S.over||S.st.some(x=>x!=='in')?'':'<button class="l" data-a="skip">Salta</button>'}${hist.length?'<button class="l" data-a="undo">Annulla</button>':''}<button class="l" data-a="code">Salva</button><button class="l" data-a="menu">Menu</button>`;
+  $('score').innerHTML=S.teams.map((t,i)=>`<div class="sc ${!S.over&&i===S.turn?'on':''}" style="--t:${COL[i]}"><span>${esc(t.n)}</span><strong aria-label="Totale ${t.tot}">${t.tot}</strong><small>${S.over?'+'+S.run[i]+' in questo turno':S.st[i]==='out'?'Fuori, punti persi':S.st[i]==='stop'?'Ferma, +'+S.run[i]+' al sicuro':'+'+S.run[i]+' da salvare'}</small></div>`).join('');
+  $('board').innerHTML=`<div id="q">${esc(q.q)}${margTxt(q.m)}</div>`+q.e.map(([n,a],i)=>{
+    const c=S.cells[i],open=c||S.over||(S.shown&&S.sel===i),A=vf[q.vf?a:'']||a;
+    return `<div class="cell" style="grid-area:${POS[i]}"><span class="n">${esc(n)}</span>${open?`<div class="ans ${c?(c.ok?'':'no'):S.over?'left':''} ${fresh===i?'new':''}" ${c?`style="--t:${COL[c.t]}"`:''}>${esc(A)}${c?`<em>${c.ok?'Giusta':'Errore'}</em>`:''}</div>`:`<button class="chip ${S.sel===i?'sel':''}" data-a="pick" data-v="${i}" ${S.shown?'disabled':''} aria-pressed="${S.sel===i}" aria-label="Scegli ${esc(n)}"></button>`}</div>`}).join('');
+  $('panel').innerHTML=panel();fresh=-1;
+  if(why==='pick'&&S.sel>=0)document.querySelector('.chip.sel').focus({preventScroll:true});
+}
+// Codice partita: tutto lo stato in un testo, senza server. Le domande sono riconosciute dal loro testo,
+// quindi il codice resta valido anche se l'elenco cambia ordine o si allunga.
+const SITE=true,STATI=['in','stop','out'];
+const keys=()=>Array.isArray(Q)?Object.keys(Q):Object.keys(Q);
+const fnv=a=>{let h=2166136261;for(const c of a)h=Math.imul(h^c,16777619)>>>0;return (h^h>>>16)&65535};
+const qh=k=>fnv(new TextEncoder().encode(Q[k].q.replace(/\u00ad/g,'')));
+function encode(){
+  const b=[],w=n=>{while(n>127){b.push(n&127|128);n>>>=7}b.push(n)},h=n=>b.push(n>>8,n&255);
+  w(S.target);w(S.teams.length);
+  S.teams.forEach((t,i)=>{const n=new TextEncoder().encode(t.n);w(n.length);b.push(...n);w(t.tot);w(S.run[i]);w(STATI.indexOf(S.st[i]))});
+  w(S.round);w(S.turn);w(+S.over);h(qh(S.qi));
+  S.cells.forEach(c=>w(c?1+c.t*2+ +c.ok:0));
+  const u=S.used.filter(k=>Q[k]);w(u.length);u.forEach(k=>h(qh(k)));
+  h(fnv(b));
+  return 'DT1-'+btoa(String.fromCharCode(...b)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function decode(txt){ // null se il codice è incompleto o sbagliato
+  try{
+    const m=txt.replace(/\s+/g,'').match(/DT1-([\w-]+)/);if(!m)return null;
+    const b=[...atob(m[1].replace(/-/g,'+').replace(/_/g,'/'))].map(c=>c.charCodeAt(0));
+    const sum=b.splice(-2);if(b.length<20||(sum[0]<<8|sum[1])!==fnv(b))return null;
+    let p=0;const r=()=>{let n=0,k=0,c;do{c=b[p++];if(c===undefined)throw 0;n|=(c&127)<<k;k+=7}while(c&128);return n},h=()=>r2(b[p++],b[p++]),r2=(x,y)=>x<<8|y;
+    const s={phase:'play',target:r(),teams:[],run:[],st:[],sel:-1,shown:false},n=r();
+    if(n<2||n>4)return null;
+    for(let i=0;i<n;i++){const l=r();s.teams.push({n:new TextDecoder().decode(new Uint8Array(b.slice(p,p+=l))),tot:r()});s.run.push(r());s.st.push(STATI[r()])}
+    s.round=r();s.starter=(s.round-1)%n;s.turn=r();s.over=!!r();
+    const q=h();s.cells=[...Array(10)].map(()=>{const c=r();return c?{t:c-1>>1,ok:!!(c-1&1)}:null});
+    const set=new Set([...Array(r())].map(h)),K=keys();
+    s.used=K.filter(k=>set.has(qh(k)));s.qi=K.find(k=>qh(k)===q);
+    return s.turn<n&&s.cells.every(c=>!c||c.t<n)&&s.st.every(Boolean)?s:null;
+  }catch(e){return null}
+}
+function preview(){
+  const v=$('in').value.trim(),d=v&&decode(v);$('go').disabled=!d;
+  $('prev').textContent=!v?'':!d?'Codice non valido: controllate di averlo incollato tutto.':`Turno ${d.round}: ${d.teams.map(t=>t.n+' '+t.tot).join(', ')}.${S.phase==='play'?' Prende il posto della partita aperta su questo telefono.':''}`;
+}
+$('in').addEventListener('input',preview);
+$('go').addEventListener('click',()=>{
+  const d=decode($('in').value);if(!d)return;
+  // Le carte già viste su questo telefono restano giocate, oltre a quelle della partita ripresa
+  d.used=[...new Set([...d.used,...S.used])];S=d;hist=[];
+  // La domanda di quel turno non c'è più nell'elenco: si rifà il turno con un'altra
+  if(S.qi===undefined){if(!S.over)S.round--;newRound()}
+  act.close();render('next');
+});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText($('out').value);$('msg').textContent='Copiato. Incollatelo in una nota o in un messaggio.'}
+  catch(e){$('out').focus();$('out').select();$('msg').textContent='Il codice è selezionato: tenete premuto e scegliete Copia.'}
+});
+$('share').addEventListener('click',()=>navigator.share({title:'SmartMarmotta',url:location.origin+location.pathname+'#'+$('out').value}).catch(()=>{}));
+(async()=>{
+  try{const r=await fetch('domande.txt',{cache:'no-cache'});if(!r.ok)throw 0;parse(await r.text())}catch(e){}
+  const n=Object.keys(Q).length;
+  if(!n){render();$('err').textContent='Non riesco a leggere domande.txt. Controllate la connessione e ricaricate la pagina.';$('start').disabled=true;return}
+  let x;try{x=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+  if(x?.S?.teams){
+    S=x.S;hist=x.hist||[];
+    // Domanda in corso tolta o modificata nel file: i totali restano, si pesca un'altra domanda
+    if(S.phase==='play'&&!Object.hasOwn(Q,S.qi)){hist=[];S.round--;newRound()}
+  }
+  render();
+  if(bad.length)$('err').textContent='Domande saltate, controllate che abbiano 10 righe complete e un testo unico: '+bad.join(' / ');
+  const link=()=>{if(!/DT1-/.test(location.hash))return;act.load();$('in').value=location.hash.slice(1);preview();history.replaceState(null,'',location.pathname)};
+  link();addEventListener('hashchange',link);
+})();
+navigator.serviceWorker?.register('sw.js').catch(()=>{});
+}</script>
+</body></html>

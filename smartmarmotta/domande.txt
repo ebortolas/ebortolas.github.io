@@ -1,0 +1,2476 @@
+Domande di SmartMarmotta. Le righe prima della prima categoria vengono ignorate.
+Categoria: riga che inizia con #. Domanda: una riga normale.
+Sotto ogni domanda servono 10 righe nel formato: - elemento = risposta
+Se le risposte sono anni, sotto la domanda potete mettere il margine: > ±2 oppure > ±5, prima del 1900 ±25
+Per il vero o falso scrivete Vero o Falso come risposta in tutte e 10 le righe.
+
+# Altopiano di Asiago
+
+È uno dei Sette Comuni?
+- Asiago = Vero
+- Luserna = Falso
+- Gallio = Vero
+- Valstagna = Falso
+- Foza = Vero
+- Enego = Vero
+- Caltrano = Falso
+- Rotzo = Vero
+- Folgaria = Falso
+- Roana = Vero
+
+Che cosa vuol dire in cimbro?
+- Bischofarn = Vescovi
+- Maano = Luna
+- Balde = Bosco
+- Vüchtzane = Quindici
+- Schbanz = Coda
+- Zboa = Due
+- Sibane = Sette
+- Guatn abas = Buonasera
+- Guatn mòrgan = Buongiorno
+- Bia steasto? = Come stai?
+
+Che paese è, in cimbro?
+- Slege = Asiago
+- Robaan = Roana
+- Ghèl = Gallio
+- Vüüsche = Foza
+- Kan Zune = Cesuna
+- Ghenebe = Enego
+- Roan = Canove
+- Kamprube = Camporovere
+- Kunka = Treschè Conca
+- Toballe = Mezzaselva
+
+Altopiano di Asiago: in che anno?
+> ±5, prima del 1900 ±25
+- Nasce la Reggenza dei Sette Comuni = 1310
+- Finisce la Reggenza = 1807
+- Campana di Piazza Campana = 1280
+- Finita la Calà del Sasso = 1383
+- Fondato l'Osservatorio = 1942
+- Primo arrivo del Giro d'Italia ad Asiago = 1930
+- Primo Festivalbar = 1964
+- Record di freddo: -31 °C = 1942
+- Esce Il sergente nella neve = 1953
+- Chiude il trenino di Asiago = 1958
+
+Altopiano di Asiago: è vero?
+- Qui c'è la campana più antica del Veneto = Vero
+- La cima più alta è l'Ortigara = Falso
+- A Stoccareddo quasi tutti si chiamano Baù = Vero
+- Il record di freddo ad Asiago è -20 °C = Falso
+- L'aeroporto è sopra i 1000 metri = Vero
+- Il Kumetto è un formaggio = Falso
+- La Nazionale di calcio fu qui in ritiro nel 1966 = Vero
+- Sasso è frazione di Gallio = Falso
+- Rigoni Stern rifiutò il Senato a vita = Vero
+- L'osservatorio è milanese = Falso
+
+# Padova e Veneto
+
+Padova: di chi è l'opera?
+- Affreschi dell'Oratorio di San Giorgio = Altichiero da Zevio
+- Affreschi dell'Oratorio di San Michele = Jacopo da Verona
+- Affreschi del Battistero = Giusto de' Menabuoi
+- Affreschi della Reggia Carrarese = Guariento
+- Loggia Cornaro = Falconetto
+- Affreschi del Palazzo della Ragione = Nicolò Miretto e Stefano da Ferrara
+- Idea di Prato della Valle = Andrea Memmo
+- Dante e Giotto in Prato della Valle = Vincenzo Vela
+- Canova in Prato della Valle = Giovanni Ferrari
+- Commedie alla Loggia Cornaro = Ruzante
+
+Padova: in che anno?
+> ±5, prima del 1900 ±25
+- Cantiere del Palazzo della Ragione = 1172
+- Consacrato il Battistero = 1281
+- Giotto finisce gli Scrovegni = 1305
+- Donatello fonde il Gattamelata = 1453
+- Nasce l'Orto botanico = 1545
+- Costruita la Loggia Cornaro = 1524
+- Teatro anatomico = 1594
+- Si laurea Elena Cornaro Piscopia = 1678
+- Nasce la Specola = 1777
+- Il Pedrocchi inizia a chiudere di notte = 1916
+
+Padova: è vero?
+- Resistette all'assedio del 1509 = Vero
+- Galileo ci insegnava medicina = Falso
+- Prato della Valle ha 78 statue = Vero
+- L'Università è la più antica d'Italia = Falso
+- La Gatta di Sant'Andrea fu abbattuta nel 2013 = Vero
+- Il tram corre su due rotaie = Falso
+- L'Orto botanico è del 1745 = Falso
+- Un papa pagò gli Scrovegni = Falso
+- Il Pedrocchi restava aperto giorno e notte = Vero
+- La pazientina è una torta = Vero
+
+È in provincia di Padova?
+- Casale di Scodosia = Vero
+- Noventa Vicentina = Falso
+- Trebaseleghe = Vero
+- Lonigo = Falso
+- Vo' = Vero
+- Montagnana = Vero
+- Resana = Falso
+- Arquà Petrarca = Vero
+- Adria = Falso
+- Piove di Sacco = Vero
+
+È nato a Padova?
+- Giuseppe Tartini = Falso
+- Giovanni Battista Belzoni = Vero
+- Tullio Levi-Civita = Vero
+- Pietro Bembo = Falso
+- Maurizio Cattelan = Vero
+- Francesco Toldo = Vero
+- Elena Cornaro Piscopia = Falso
+- Arrigo Boito = Vero
+- Antonio Canova = Falso
+- Bartolomeo Cristofori = Vero
+
+Che cosa vuol dire in veneto?
+- Piavoea = Bambola
+- Comio = Gomito
+- Cogoma = Caffettiera
+- Pitèr = Vaso da fiori
+- Pissegon = Pizzicotto
+- Bagigi = Arachidi
+- Sculiero = Cucchiaio
+- Ciacola = Chiacchiera
+- Cicara = Tazzina
+- Piria = Imbuto
+
+# Geografia
+
+Qual è la capitale?
+- Australia = Canberra
+- Canada = Ottawa
+- Palau = Ngerulmud
+- Suriname = Paramaribo
+- Marocco = Rabat
+- Nuova Zelanda = Wellington
+- Bhutan = Thimphu
+- Kenya = Nairobi
+- Kazakistan = Astana
+- Burkina Faso = Ouagadougou
+
+In quale regione si trova?
+- Matera = Basilicata
+- Alberobello = Puglia
+- Civita di Bagnoregio = Lazio
+- Urbino = Marche
+- Orvieto = Umbria
+- Pitigliano = Toscana
+- Tropea = Calabria
+- Bobbio = Emilia-Romagna
+- Isernia = Molise
+- Aquileia = Friuli-Venezia Giulia
+
+È uno Stato indipendente?
+- Palau = Vero
+- Groenlandia = Falso
+- Kiribati = Vero
+- Porto Rico = Falso
+- Liechtenstein = Vero
+- Scozia = Falso
+- Nauru = Vero
+- Nuova Caledonia = Falso
+- Brunei = Vero
+- Aruba = Falso
+
+Quale fiume la attraversa?
+- Varsavia = Vistola
+- Baghdad = Tigri
+- Seul = Han
+- Colonia = Reno
+- Budapest = Danubio
+- Lione = Rodano (e Saona)
+- Il Cairo = Nilo
+- Verona = Adige
+- Praga = Moldava
+- Siviglia = Guadalquivir
+
+In quale Paese si trova?
+- Sigiriya = Sri Lanka
+- Petra = Giordania
+- Angkor Wat = Cambogia
+- Borobudur = Indonesia
+- Persepoli = Iran
+- Meteora = Grecia
+- Kilimangiaro = Tanzania
+- Cristo Redentore = Brasile
+- Timbuctù = Mali
+- Chichén Itzá = Messico
+
+Qual è il capoluogo?
+- Galizia (Spagna) = Santiago de Compostela
+- Baviera (Germania) = Monaco di Baviera
+- Basilicata = Potenza
+- Molise = Campobasso
+- Abruzzo = L'Aquila
+- Corsica (Francia) = Ajaccio
+- Friuli-Venezia Giulia = Trieste
+- Carinzia (Austria) = Klagenfurt
+- Trentino-Alto Adige = Trento
+- Normandia (Francia) = Rouen
+
+Supera i 4000 metri?
+- Gran Paradiso = Vero
+- Monviso = Falso
+- Cervino = Vero
+- Gran Sasso = Falso
+- Monte Rosa = Vero
+- Monte Fuji = Falso
+- Toubkal (Marocco) = Vero
+- Marmolada = Falso
+- Teide = Falso
+- Aconcagua = Vero
+
+Di quale Paese è il dominio?
+- .lk = Sri Lanka
+- .mg = Madagascar
+- .ee = Estonia
+- .hr = Croazia
+- .ie = Irlanda
+- .dz = Algeria
+- .se = Svezia
+- .za = Sudafrica
+- .kh = Cambogia
+- .is = Islanda
+
+Ha uno sbocco sul mare?
+- Laos = Falso
+- Giordania = Vero
+- Bolivia = Falso
+- Eswatini = Falso
+- Rep. Dem. del Congo = Vero
+- Zambia = Falso
+- Etiopia = Falso
+- Belgio = Vero
+- Bosnia ed Erzegovina = Vero
+- Paraguay = Falso
+
+In quale Stato americano?
+- Albuquerque = New Mexico
+- Omaha = Nebraska
+- Chicago = Illinois
+- Milwaukee = Wisconsin
+- Boston = Massachusetts
+- Louisville = Kentucky
+- Baltimora = Maryland
+- New Orleans = Louisiana
+- Atlanta = Georgia
+- Detroit = Michigan
+
+# Astronomia e spazio
+
+Di quale corpo celeste è la luna?
+- Titano = Saturno
+- Ganimede = Giove
+- Fobos = Marte
+- Caronte = Plutone
+- Tritone = Nettuno
+- Miranda = Urano
+- Iperione = Saturno
+- Amaltea = Giove
+- Disnomia = Eris
+- Dattilo = Asteroide Ida
+
+Dove andò la sonda?
+- Cassini = Saturno
+- New Horizons = Plutone
+- Juno = Giove
+- Rosetta = Cometa 67P
+- MESSENGER = Mercurio
+- Magellan = Venere
+- Dawn = Vesta e Cerere
+- OSIRIS-REx = Bennu
+- Hayabusa2 = Ryugu
+- NEAR Shoemaker = Eros
+
+Telescopi e rivelatori: in quale Paese?
+- FAST = Cina
+- Arecibo (crollato) = Porto Rico
+- MeerKAT = Sudafrica
+- Jodrell Bank = Regno Unito
+- Effelsberg = Germania
+- Borexino = Italia
+- Super-Kamiokande = Giappone
+- GMRT = India
+- H.E.S.S. = Namibia
+- BTA-6 (specchio da 6 m) = Russia
+
+In quale costellazione è la stella?
+- Betelgeuse = Orione
+- Vega = Lira
+- Antares = Scorpione
+- Spica = Vergine
+- Altair = Aquila
+- Algol = Perseo
+- Mira = Balena
+- Fomalhaut = Pesce Australe
+- Achernar = Eridano
+- Alphard = Idra
+
+Astronomia: chi lo scoprì o inventò?
+- Titano = Christiaan Huygens
+- Plutone = Clyde Tombaugh
+- La prima pulsar = Jocelyn Bell Burnell
+- Radiazione cosmica di fondo = Penzias e Wilson
+- 51 Pegasi b = Mayor e Queloz
+- Cerere = Giuseppe Piazzi
+- Il CCD = Boyle e Smith
+- Onde radio dalla Via Lattea = Karl Jansky
+- Fobos e Deimos = Asaph Hall
+- Relazione periodo-luminosità delle Cefeidi = Henrietta Leavitt
+
+Spazio: in che anno?
+> ±2
+- Sputnik 1 = 1957
+- Vola Jurij Gagarin = 1961
+- Vola Valentina Tereškova = 1963
+- Partono le Voyager = 1977
+- Disastro del Challenger = 1986
+- Lancio di Hubble = 1990
+- Primo modulo della ISS = 1998
+- Philae atterra sulla cometa = 2014
+- San Marco 1, primo satellite italiano = 1964
+- Uhuru, primo satellite per raggi X = 1970
+
+# Scienza e natura
+
+È un mammifero?
+- Solenodonte = Vero
+- Celacanto = Falso
+- Ornitorinco = Vero
+- Squalo balena = Falso
+- Oritteropo = Vero
+- Echidna = Vero
+- Tritone = Falso
+- Lamantino = Vero
+- Cavalluccio marino = Falso
+- Pangolino = Vero
+
+Qual è il simbolo chimico?
+- Antimonio = Sb
+- Rutherfordio = Rf
+- Manganese = Mn
+- Piombo = Pb
+- Zirconio = Zr
+- Potassio = K
+- Mercurio = Hg
+- Stagno = Sn
+- Palladio = Pd
+- Tungsteno = W
+
+Che verso fa?
+- Asino = Raglia
+- Cavallo = Nitrisce
+- Volpe = Guaiola (o guaisce)
+- Gufo = Bubola
+- Coniglio = Ziga
+- Cicala = Frinisce
+- Maiale = Grugnisce
+- Cervo = Bramisce
+- Corvo = Gracchia
+- Tacchino = Gloglotta
+
+Per la botanica è un frutto?
+- Fagiolino = Vero
+- Carciofo = Falso
+- Oliva = Vero
+- Patata = Falso
+- Melanzana = Vero
+- Cetriolo = Vero
+- Sedano = Falso
+- Peperone = Vero
+- Rabarbaro = Falso
+- Cipolla = Falso
+
+Che cosa studia?
+- Glottologia = Lingue
+- Oologia = Uova
+- Limnologia = Laghi
+- Micologia = Funghi
+- Numismatica = Monete
+- Ampelografia = Viti e vitigni
+- Ittiologia = Pesci
+- Speleologia = Grotte
+- Vessillologia = Bandiere
+- Etimologia = Origine delle parole
+
+Come si chiama il piccolo?
+- Balena = Balenottero
+- Trota = Avannotto
+- Volpe = Volpacchiotto
+- Capra = Capretto
+- Cervo = Cerbiatto
+- Lepre = Leprotto
+- Oca = Papero
+- Aquila = Aquilotto
+- Libellula = Ninfa (o naiade)
+- Medusa = Efira
+
+A chi lo dobbiamo?
+- Deriva dei continenti = Alfred Wegener
+- Stetoscopio = René Laennec
+- Scoperta di Urano = William Herschel
+- Parafulmine = Benjamin Franklin
+- Tavola periodica = Dmitrij Mendeleev
+- Scoperta del polonio = Marie e Pierre Curie
+- Relatività generale = Albert Einstein
+- Cinematografo = Fratelli Lumière
+- Vaccino antirabbico = Louis Pasteur
+- Barometro a mercurio = Evangelista Torricelli
+
+È un metallo?
+- Gallio = Vero
+- Zolfo = Falso
+- Litio = Vero
+- Iodio = Falso
+- Calcio = Vero
+- Carbonio = Falso
+- Uranio = Vero
+- Bromo = Falso
+- Rutenio = Vero
+- Fosforo = Falso
+
+# Film da popcorn
+
+Chi è l'attore o l'attrice?
+- Gamora = Zoe Saldaña
+- Davy Jones = Bill Nighy
+- L'Imperatore Palpatine = Ian McDiarmid
+- Wolverine = Hugh Jackman
+- Furiosa (2015) = Charlize Theron
+- Serse in 300 = Rodrigo Santoro
+- Ethan Hunt = Tom Cruise
+- Katniss Everdeen = Jennifer Lawrence
+- John Wick = Keanu Reeves
+- Massimo Decimo Meridio = Russell Crowe
+
+In quale film o saga lo trovi?
+- Korben Dallas = Il quinto elemento
+- Rick Deckard = Blade Runner
+- Dominic Toretto = Fast & Furious
+- Jena Plissken = 1997: Fuga da New York
+- Imhotep = La mummia
+- Ellen Ripley = Alien
+- Doc Brown = Ritorno al futuro
+- Bella Swan = Twilight
+- Sarah Connor = Terminator
+- John McClane = Trappola di cristallo
+
+In quale film d'animazione?
+- Carl Fredricksen = Up
+- Hiccup = Dragon Trainer
+- Tadashi Hamada = Big Hero 6
+- Judy Hopps = Zootropolis
+- Dory = Alla ricerca di Nemo
+- Miguel = Coco
+- Hogarth Hughes = Il gigante di ferro
+- Po = Kung Fu Panda
+- Sid il bradipo = L'era glaciale
+- Linguini = Ratatouille
+
+Di quale film è il cattivo?
+- Immortan Joe = Mad Max: Fury Road
+- Crudelia De Mon = La carica dei 101
+- Agente Smith = Matrix
+- Yzma = Le follie dell'imperatore
+- Hans Gruber = Trappola di cristallo
+- Hans Landa = Bastardi senza gloria
+- Anton Chigurh = Non è un paese per vecchi
+- Sindrome = Gli Incredibili
+- Gaston = La bella e la bestia
+- Commodo = Il gladiatore
+
+In che anno è uscito nel mondo?
+> ±2
+- Alien = 1979
+- Blade Runner = 1982
+- Il gladiatore = 2000
+- Ghostbusters = 1984
+- Terminator 2 = 1991
+- Top Gun: Maverick = 2022
+- Skyfall = 2012
+- Jurassic World = 2015
+- Il ritorno del re = 2003
+- Harry Potter e i Doni della Morte 2 = 2011
+
+Ha incassato più di un miliardo di dollari?
+- Alice in Wonderland (2010) = Vero
+- Spider-Man 3 (2007) = Falso
+- Aladdin (2019) = Vero
+- Inception = Falso
+- Frozen = Vero
+- Wonder Woman = Falso
+- Zootropolis (2016) = Vero
+- Oppenheimer = Falso
+- Inside Out 2 = Vero
+- Harry Potter e i Doni della Morte 2 = Vero
+
+Di quale film è la frase?
+- «Nessuno può mettere Baby in un angolo» = Dirty Dancing
+- «Francamente me ne infischio» = Via col vento
+- «Houston, abbiamo un problema» = Apollo 13
+- «Vedo la gente morta» = Il sesto senso
+- «Scatenate l'inferno» = Il gladiatore
+- «È tempo di morire» = Blade Runner
+- «Mi piace l'odore del napalm» = Apocalypse Now
+- «Il mio tesoro» = Il Signore degli Anelli
+- «Nessuno è perfetto» = A qualcuno piace caldo
+- «Una scatola di cioccolatini» = Forrest Gump
+
+Qual è il titolo originale?
+- La donna che visse due volte = Vertigo
+- Mamma, ho perso l'aereo = Home Alone
+- L'attimo fuggente = Dead Poets Society
+- Una notte da leoni = The Hangover
+- Se mi lasci ti cancello = Eternal Sunshine of the Spotless Mind
+- L'aereo più pazzo del mondo = Airplane!
+- Ti presento i miei = Meet the Parents
+- Sentieri selvaggi = The Searchers
+- Mezzogiorno di fuoco = High Noon
+- Tutti pazzi per Mary = There's Something About Mary
+
+Chi c'è sotto la maschera?
+- Daredevil = Matt Murdock
+- Il Soldato d'Inverno = Bucky Barnes
+- Catwoman = Selina Kyle
+- Ciclope degli X-Men = Scott Summers
+- Nightwing = Dick Grayson
+- Rorschach = Walter Kovacs
+- Wonder Woman = Diana Prince
+- Deadpool = Wade Wilson
+- Black Panther = T'Challa
+- Doctor Strange = Stephen Strange
+
+# Harry Potter
+
+Di quale Casa di Hogwarts?
+- Cormac McLaggen = Grifondoro
+- Horace Lumacorno = Serpeverde
+- Zacharias Smith = Tassorosso
+- Mirtilla Malcontenta = Corvonero
+- Severus Piton = Serpeverde
+- Cho Chang = Corvonero
+- Justin Finch-Fletchley = Tassorosso
+- Pomona Sprite = Tassorosso
+- Filius Vitious = Corvonero
+- Minerva McGranitt = Grifondoro
+
+Che cosa fa l'incantesimo?
+- Levicorpus = Appende per la caviglia
+- Muffliato = Impedisce di origliare
+- Legilimens = Legge nella mente
+- Sectumsempra = Ferisce con tagli profondi
+- Petrificus Totalus = Paralizza il corpo
+- Densaugeo = Fa allungare i denti
+- Expecto Patronum = Evoca il Patronus
+- Incendio = Accende il fuoco
+- Riddikulus = Sconfigge i Mollicci
+- Stupeficium = Schianta
+
+Chi lo interpreta nei film?
+- Horace Lumacorno = Jim Broadbent
+- Sibilla Cooman = Emma Thompson
+- Gilderoy Allock = Kenneth Branagh
+- Malocchio Moody = Brendan Gleeson
+- Dolores Umbridge = Imelda Staunton
+- Lucius Malfoy = Jason Isaacs
+- Barty Crouch Junior = David Tennant
+- Bellatrix Lestrange = Helena Bonham Carter
+- Sirius Black = Gary Oldman
+- Cedric Diggory = Robert Pattinson
+
+Che cosa insegna a Hogwarts?
+- Septima Vector = Aritmanzia
+- Bathsheda Babbling = Antiche Rune
+- Charity Burbage = Babbanologia
+- Sprite = Erbologia
+- Fiorenzo = Divinazione
+- Professoressa Caporal = Cura delle Creature Magiche
+- Rüf = Storia della Magia
+- Sinistra = Astronomia
+- Allock = Difesa contro le Arti Oscure
+- Madama Bumb = Volo
+
+È nei libri di Harry Potter ma non nei film?
+- Bertha Jorkins = Vero
+- Aberforth Silente = Falso
+- La Sfinge nel labirinto = Vero
+- L'elfo Kreacher = Falso
+- Il C.R.E.P.A. = Vero
+- Igor Karkaroff = Falso
+- Ludo Bagman = Vero
+- La Mappa del Malandrino = Falso
+- Il professor Rüf = Vero
+- Il Platano Picchiatore = Falso
+
+In quale libro di Harry Potter (da 1 a 7)?
+- La Felix Felicis = 6
+- Arriva Rita Skeeter = 4
+- Grop il gigante = 5
+- Zia Marge si gonfia = 3
+- Muore Silente = 6
+- Lo Specchio delle Brame = 1
+- La spada nello stagno ghiacciato = 7
+- Nasce l'Esercito di Silente = 5
+- Il matrimonio di Bill e Fleur = 7
+- La Ford Anglia volante = 2
+
+Che creatura è?
+- Errol = Gufo
+- Crosta = Topo
+- Grattastinchi = Gatto
+- Fiorenzo = Centauro
+- Aragog = Ragno gigante
+- Trevor = Rospo
+- Thor di Hagrid = Cane
+- Fuffi = Cane a tre teste
+- Tenebrus = Thestral
+- Arnold di Ginny = Puffola Pigmea
+
+# Da ridere
+
+Animali: è vero?
+- Il wombat fa la cacca a cubetti = Vero
+- Lo struzzo nasconde la testa nella sabbia = Falso
+- L'ornitorinco maschio è velenoso = Vero
+- Il bradipo fa la cacca circa una volta a settimana = Vero
+- Le lontre di mare dormono per mano = Vero
+- Il camaleonte copia qualsiasi sfondo = Falso
+- I fenicotteri nascono grigi = Vero
+- Il koala ha impronte digitali simili alle nostre = Vero
+- I lemming si suicidano in massa = Falso
+- Il cammello ha l'acqua nelle gobbe = Falso
+
+Come si dice in modo elegante?
+- Singhiozzo = Singulto
+- Livido = Ecchimosi
+- Rutto = Eruttazione
+- Sangue dal naso = Epistassi
+- Pelle d'oca = Orripilazione
+- Alito pesante = Alitosi
+- Formicolio = Parestesia
+- Pancia che brontola = Borborigmo
+- Fare la cacca = Defecazione
+- Russare = Roncopatia
+
+Che verso fa in inglese? Imitatelo!
+- Asino = Hee-haw
+- Tacchino = Gobble gobble
+- Gallo = Cock-a-doodle-doo
+- Maiale = Oink
+- Corvo = Caw
+- Anatra = Quack
+- Pecora = Baa
+- Rana = Ribbit
+- Cavallo = Neigh
+- Gufo = Hoot
+
+È un comune italiano vero?
+- Strangolagalli = Vero
+- Paperino = Falso
+- Golasecca = Vero
+- Trepalle = Falso
+- Supersano = Vero
+- Bastardo = Falso
+- Medicina = Vero
+- Pennica sul Po = Falso
+- Capracotta = Vero
+- Sgurgola = Vero
+
+Esiste davvero questa gara?
+- Mondiale di raccolta di frutti di bosco = Vero
+- Sollevamento lasagne = Falso
+- Mondiale di surf per cani = Vero
+- Scacchi sott'acqua = Vero
+- Mondiale dei Babbi Natale = Vero
+- Mondiale di rutto sincronizzato = Falso
+- Scacchi e pugilato insieme = Vero
+- Sci sulla polenta = Falso
+- Rincorsa al formaggio = Vero
+- Snorkeling nella palude = Vero
+
+Quanti ne ha o quanti sono?
+- Cuori di un polpo = 3
+- Ossa di un adulto = 206
+- Occhi di un'ape = 5
+- Vertebre nel collo di una giraffa = 7
+- Dita di una mano di Topolino = 4
+- Tasti di un pianoforte = 88
+- Corde di un'arpa da concerto = 47
+- Cromosomi in una cellula umana = 46
+- Punte di un fiocco di neve = 6
+- Cavità dello stomaco di una mucca = 4
+
+# Attualità
+
+Chi ha vinto nel 2026?
+- Festival di Sanremo = Sal Da Vinci
+- Eurovision = Bulgaria
+- Premio Strega = Michele Mari
+- Nobel per la letteratura = Anne Carson
+- Nobel per la pace = Navi Pillay
+- Giro d'Italia = Jonas Vingegaard
+- Mondiale di Formula 1 = Kimi Antonelli
+- Premio Strega Europeo = Leila Guerriero
+- Coppa Davis = Italia
+- Oscar miglior film = Una battaglia dopo l'altra
+
+Chi è in carica a fine 2026?
+- Papa = Leone XIV
+- Segretario della NATO = Mark Rutte
+- Presidente ceco = Petr Pavel
+- Presidente rumeno = Nicușor Dan
+- Premier britannico = Andy Burnham
+- Premier canadese = Mark Carney
+- Premier giapponese = Sanae Takaichi
+- Presidente argentino = Javier Milei
+- Presidente polacco = Karol Nawrocki
+- Presidente del Messico = Claudia Sheinbaum
+
+In che anno è successo, di recente?
+> ±1
+- La Finlandia entra nella NATO = 2023
+- Eletto papa Leone XIV = 2025
+- Il Regno Unito lascia l'UE = 2020
+- La Bulgaria adotta l'euro = 2026
+- Italia campione d'Europa di calcio = 2021
+- Olimpiadi di Milano Cortina = 2026
+- Furto dei gioielli al Louvre = 2025
+- La Croazia adotta l'euro = 2023
+- Erutta il Cumbre Vieja (La Palma) = 2021
+- Bis mondiale della Spagna = 2026
+
+Quale azienda c'è dietro?
+- Le Chat = Mistral AI
+- Gemini = Google
+- Claude = Anthropic
+- Copilot = Microsoft
+- Waymo = Alphabet (Google)
+- TikTok = ByteDance
+- Starlink = SpaceX
+- Alexa = Amazon
+- CapCut = ByteDance
+- PlayStation = Sony
+
+Geopolitica: in che anno?
+> ±1
+- Referendum sulla Brexit = 2016
+- La Russia annette la Crimea = 2014
+- I talebani riprendono Kabul = 2021
+- Nasce il governo Meloni = 2022
+- La Svezia entra nella NATO = 2024
+- La Croazia entra nell'UE = 2013
+- Il Kosovo dichiara l'indipendenza = 2008
+- Accordi di Abramo = 2020
+- Indipendenza del Sud Sudan = 2011
+- Accordo sul nucleare iraniano = 2015
+
+2026: in quale Paese è successo?
+- Gli USA catturano il presidente = Venezuela
+- Finisce l'era Orbán = Ungheria
+- Haakon diventa re = Norvegia
+- Vince Keiko Fujimori = Perù
+- Vince Abelardo de la Espriella = Colombia
+- Lascia l'OPEC = Emirati Arabi Uniti
+- Il referendum dice no ai negoziati con l'UE = Islanda
+- Trionfa il partito di Balen Shah = Nepal
+- Mia Mottley vince tutti i seggi = Barbados
+- Ülle Madise eletta presidente = Estonia
+
+# Libri e arte
+
+Chi ha scritto questo libro?
+- Menzogna e sortilegio = Elsa Morante
+- Il fu Mattia Pascal = Luigi Pirandello
+- Il nome della rosa = Umberto Eco
+- Il Gattopardo = Tomasi di Lampedusa
+- Cent'anni di solitudine = García Márquez
+- Il deserto dei Tartari = Dino Buzzati
+- L'uomo senza qualità = Robert Musil
+- Austerlitz = W. G. Sebald
+- Delitto e castigo = Fëdor Dostoevskij
+- Il Maestro e Margherita = Michail Bulgakov
+
+Chi l'ha dipinto?
+- Nighthawks (I nottambuli) = Edward Hopper
+- Impressione, levar del sole = Claude Monet
+- I coniugi Arnolfini = Jan van Eyck
+- Il giardino delle delizie = Hieronymus Bosch
+- Viandante sul mare di nebbia = Caspar David Friedrich
+- Ragazza con l'orecchino di perla = Jan Vermeer
+- Las Meninas = Diego Velázquez
+- La persistenza della memoria = Salvador Dalí
+- La ronda di notte = Rembrandt
+- La zattera della Medusa = Théodore Géricault
+
+Quale autore l'ha creato?
+- Pinocchio = Carlo Collodi
+- Arsenio Lupin = Maurice Leblanc
+- Il commissario Montalbano = Andrea Camilleri
+- Don Camillo = Giovannino Guareschi
+- Hercule Poirot = Agatha Christie
+- Mary Poppins = Pamela L. Travers
+- Il conte Dracula = Bram Stoker
+- Peter Pan = J. M. Barrie
+- Corto Maltese = Hugo Pratt
+- Sandokan = Emilio Salgari
+
+In quale città è il museo?
+- Prado = Madrid
+- Uffizi = Firenze
+- Museo Egizio = Torino
+- Rijksmuseum = Amsterdam
+- Ermitage = San Pietroburgo
+- Pergamon = Berlino
+- Albertina = Vienna
+- Mauritshuis = L'Aia
+- Museo Soumaya = Città del Messico
+- Barnes Foundation = Filadelfia
+
+In quale romanzo?
+- Don Abbondio = I promessi sposi
+- Guglielmo da Baskerville = Il nome della rosa
+- Jean Valjean = I miserabili
+- Winston Smith = 1984
+- Gregor Samsa = La metamorfosi
+- Heathcliff = Cime tempestose
+- Raskol'nikov = Delitto e castigo
+- Aureliano Buendía = Cent'anni di solitudine
+- Meursault = Lo straniero
+- Leopold Bloom = Ulisse
+
+Chi è l'architetto?
+- Sagrada Família = Antoni Gaudí
+- Cupola del Duomo di Firenze = Filippo Brunelleschi
+- Bosco Verticale a Milano = Stefano Boeri
+- Guggenheim di Bilbao = Frank Gehry
+- Casa sulla cascata = Frank Lloyd Wright
+- Piramide del Louvre = I. M. Pei
+- MAXXI di Roma = Zaha Hadid
+- Villa Savoye = Le Corbusier
+- Teatro dell'Opera di Sydney = Jørn Utzon
+- Seagram Building = Mies van der Rohe
+
+# Musica e cinema
+
+Chi l'ha composto?
+- I pianeti = Gustav Holst
+- Pierino e il lupo = Prokof'ev
+- La Moldava = Bedřich Smetana
+- La gazza ladra = Gioachino Rossini
+- Il flauto magico = Mozart
+- Peer Gynt = Edvard Grieg
+- Lo schiaccianoci = Čajkovskij
+- Boléro = Maurice Ravel
+- Il Messia = Händel
+- Shéhérazade (1888) = Rimskij-Korsakov
+
+Chi è il regista?
+- La dolce vita = Federico Fellini
+- Lo chiamavano Trinità... = Enzo Barboni (E.B. Clucher)
+- Psyco (1960) = Alfred Hitchcock
+- Shining = Stanley Kubrick
+- Mad Max: Fury Road = George Miller
+- Il sorpasso = Dino Risi
+- Nuovo Cinema Paradiso = Giuseppe Tornatore
+- Metropolis (1927) = Fritz Lang
+- Parasite = Bong Joon-ho
+- La grande bellezza = Paolo Sorrentino
+
+Chi la canta?
+- Impressioni di settembre = Premiata Forneria Marconi
+- Luci a San Siro = Roberto Vecchioni
+- La canzone del sole = Lucio Battisti
+- Caruso = Lucio Dalla
+- Alghero = Giuni Russo
+- La cura = Franco Battiato
+- Certe notti = Ligabue
+- Bocca di Rosa = Fabrizio De André
+- Sapore di sale = Gino Paoli
+- Napule è = Pino Daniele
+
+Chi è la voce storica del gruppo?
+- Depeche Mode = Dave Gahan
+- The Cure = Robert Smith
+- Joy Division = Ian Curtis
+- R.E.M. = Michael Stipe
+- The Doors = Jim Morrison
+- Radiohead = Thom Yorke
+- The Police = Sting
+- Måneskin = Damiano David
+- Negramaro = Giuliano Sangiorgi
+- Oasis = Liam Gallagher
+
+In che anno è uscito l'album?
+> ±2
+- Sgt. Pepper's (Beatles) = 1967
+- The Dark Side of the Moon (Pink Floyd) = 1973
+- Back in Black (AC/DC) = 1980
+- Led Zeppelin IV = 1971
+- The Wall (Pink Floyd) = 1979
+- Paranoid (Black Sabbath) = 1970
+- The Number of the Beast (Iron Maiden) = 1982
+- Master of Puppets (Metallica) = 1986
+- Ramones (Ramones) = 1976
+- In the Court of the Crimson King = 1969
+
+Rock e metal: di chi è il pezzo?
+- Smoke on the Water = Deep Purple
+- Highway to Hell = AC/DC
+- Stairway to Heaven = Led Zeppelin
+- Ace of Spades = Motörhead
+- Born to Be Wild = Steppenwolf
+- Breaking the Law = Judas Priest
+- The Boys Are Back in Town = Thin Lizzy
+- Holy Diver = Dio
+- (Don't Fear) The Reaper = Blue Öyster Cult
+- Raining Blood = Slayer
+
+In quale gruppo suonava?
+- Slash = Guns N' Roses
+- Angus Young = AC/DC
+- John Bonham = Led Zeppelin
+- Syd Barrett = Pink Floyd
+- Tony Iommi = Black Sabbath
+- Keith Moon = The Who
+- Cliff Burton = Metallica
+- Dave Murray = Iron Maiden
+- Geddy Lee = Rush
+- Robert Fripp = King Crimson
+
+Rock: che strumento suonava?
+- Jimi Hendrix = Chitarra
+- Ringo Starr = Batteria
+- Lemmy Kilmister = Basso
+- Ian Anderson (Jethro Tull) = Flauto
+- Clarence Clemons (con Springsteen) = Sassofono
+- Jon Lord (Deep Purple) = Organo Hammond
+- Brian Jones in Paint It Black = Sitar
+- Bon Scott in It's a Long Way to the Top = Cornamusa
+- John Cale (Velvet Underground) = Viola
+- Jean-Luc Ponty (con Frank Zappa) = Violino
+
+Teoria musicale: quanti sono?
+- Linee del pentagramma = 5
+- Semitoni in un'ottava = 12
+- Crome in una semibreve = 8
+- Diesis in Re maggiore = 2
+- Bemolle in La bemolle maggiore = 4
+- Bemolle in Re bemolle maggiore = 5
+- Diesis in Fa diesis maggiore = 6
+- Semitoni in una terza minore = 3
+- Semitoni in una quinta giusta = 7
+- Semitoni in una settima minore = 10
+
+Che cosa vuol dire in uno spartito?
+- Crescendo = Sempre più forte
+- Pianissimo = Molto piano
+- Da capo = Si ricomincia dall'inizio
+- Pizzicato = Corde pizzicate con le dita
+- Glissando = Scivolare da una nota all'altra
+- Sforzando = Accento forte e improvviso
+- Rubato = Tempo elastico
+- Tacet = Lo strumento tace
+- Una corda = Pedale del piano (sinistro)
+- Col legno = Con il legno dell'archetto
+
+# Sport
+
+Quanti giocatori in campo per squadra?
+- Lacrosse maschile = 10
+- Polo a cavallo = 4
+- Rugby league = 13
+- Pallanuoto = 7
+- Baseball (difesa) = 9
+- Pallamano = 7
+- Hockey su ghiaccio = 6
+- Football americano = 11
+- Curling = 4
+- Beach volley = 2
+
+Ha vinto almeno un Mondiale di calcio?
+- Uruguay = Vero
+- Paesi Bassi = Falso
+- Inghilterra = Vero
+- Cile = Falso
+- Svezia = Falso
+- Spagna = Vero
+- Ungheria = Falso
+- Francia = Vero
+- Cecoslovacchia = Falso
+- Argentina = Vero
+
+In quale sport è famoso?
+- Federica Pellegrini = Nuoto
+- Alberto Tomba = Sci alpino
+- Valentino Rossi = Motociclismo
+- Marco Pantani = Ciclismo
+- Magnus Carlsen = Scacchi
+- Wayne Gretzky = Hockey su ghiaccio
+- Nadia Comăneci = Ginnastica artistica
+- Armin Zöggeler = Slittino
+- Valentina Vezzali = Scherma
+- Muhammad Ali = Pugilato
+
+In quale sport si dice?
+- Bogey = Golf
+- Ippon = Judo
+- Mischia = Rugby
+- Salchow = Pattinaggio di figura
+- Pole position = Automobilismo
+- Volée = Tennis
+- Telemark = Sci
+- Spinnaker = Vela
+- Yorker = Cricket
+- Stoccata = Scherma
+
+In quale città è lo stadio?
+- Signal Iduna Park = Dortmund
+- Maracanã = Rio de Janeiro
+- Vélodrome = Marsiglia
+- Celtic Park = Glasgow
+- Santiago Bernabéu = Madrid
+- Luigi Ferraris = Genova
+- De Kuip = Rotterdam
+- Diego Armando Maradona = Napoli
+- Allianz Arena = Monaco di Baviera
+- La Bombonera = Buenos Aires
+
+Dove erano le Olimpiadi estive?
+- 1960 = Roma
+- 1972 = Monaco di Baviera
+- 1984 = Los Angeles
+- 1992 = Barcellona
+- 1912 = Stoccolma
+- 2000 = Sydney
+- 1920 = Anversa
+- 1928 = Amsterdam
+- 1976 = Montréal
+- 1952 = Helsinki
+
+Era sport olimpico a Parigi 2024?
+- Breakdance = Vero
+- Karate = Falso
+- Kayak cross = Vero
+- Softball = Falso
+- Surf = Vero
+- Baseball = Falso
+- Trampolino elastico = Vero
+- Lacrosse = Falso
+- Arrampicata = Vero
+- Polo a cavallo = Falso
+
+Quale sport pratica?
+- Alice D'Amato = Ginnastica artistica
+- Bebe Vio = Scherma
+- Marcell Jacobs = Atletica
+- Paola Egonu = Pallavolo
+- Filippo Ganna = Ciclismo
+- Pecco Bagnaia = Motociclismo
+- Ruggero Tita = Vela
+- Gregorio Paltrinieri = Nuoto
+- Mattia Furlani = Salto in lungo
+- Irma Testa = Pugilato
+
+Quanti punti vale?
+- Meta nel rugby a 15 = 5
+- Touchdown = 6
+- Safety nel football = 2
+- Palla blu nello snooker = 5
+- Field goal nel football = 3
+- Centro nelle freccette = 50
+- Palla nera nello snooker = 7
+- Palla rossa nello snooker = 1
+- Vincere un GP di Formula 1 = 25
+- Drop nel rugby a 15 = 3
+
+Quale nazionale chiamano così?
+- Cafeteros = Colombia
+- Springboks = Sudafrica (rugby)
+- Wallabies = Australia (rugby)
+- Super Eagles = Nigeria
+- Pumas = Argentina (rugby)
+- Socceroos = Australia (calcio)
+- Reggae Boyz = Giamaica
+- Tre Leoni = Inghilterra
+- Oranje = Paesi Bassi
+- Leoni dell'Atlante = Marocco
+
+Medaglia a Milano Cortina 2026: in che sport?
+- Federica Brignone = Sci alpino
+- Arianna Fontana = Short track
+- Francesca Lollobrigida = Pattinaggio di velocità
+- Lisa Vittozzi = Biathlon
+- Michela Moioli = Snowboard
+- Federico Pellegrino = Sci di fondo
+- Stefania Constantini = Curling
+- Dominik Fischnaller = Slittino
+- Flora Tabanelli = Freestyle
+- Charlène Guignard = Pattinaggio di figura
+
+Di quale Paese è questo campione?
+- Novak Djokovic = Serbia
+- Usain Bolt = Giamaica
+- Tadej Pogačar = Slovenia
+- Manny Pacquiao = Filippine
+- Armand Duplantis = Svezia
+- Haile Gebrselassie = Etiopia
+- Hicham El Guerrouj = Marocco
+- Ole Einar Bjørndalen = Norvegia
+- Vasyl Lomachenko = Ucraina
+- Jahangir Khan (squash) = Pakistan
+
+Sport: in che anno?
+> ±2, prima del 1950 ±5
+- Italia mondiale a Berlino = 2006
+- Bolt corre i 100 in 9″58 = 2009
+- Leicester campione d'Inghilterra = 2016
+- Pantani vince Giro e Tour = 1998
+- Jesse Owens a Berlino = 1936
+- Beamon salta 8,90 m = 1968
+- Tragedia di Superga = 1949
+- Primo Mondiale di calcio = 1930
+- Prime Olimpiadi moderne = 1896
+- Primo scudetto della storia = 1898
+
+Di chi fu lo scudetto?
+- 2022-23 = Napoli
+- 2010-11 = Milan
+- 2009-10 = Inter
+- 2000-01 = Roma
+- 1999-2000 = Lazio
+- 1990-91 = Sampdoria
+- 1984-85 = Verona
+- 1969-70 = Cagliari
+- 1955-56 = Fiorentina
+- 1913-14 = Casale
+
+Chi vinse il Mondiale di Formula 1?
+- 2004 = Michael Schumacher
+- 2008 = Lewis Hamilton
+- 2016 = Nico Rosberg
+- 2007 = Kimi Räikkönen
+- 2009 = Jenson Button
+- 1997 = Jacques Villeneuve
+- 1992 = Nigel Mansell
+- 1979 = Jody Scheckter
+- 1958 = Mike Hawthorn
+- 1950 = Nino Farina
+
+# Curiosità e spettacolo
+
+2023, che annata! È successo davvero?
+- Incoronazione di re Carlo III = Vero
+- L'Argentina vince i Mondiali = Falso
+- Una sonda indiana atterra vicino al polo sud lunare = Vero
+- Viene lanciato ChatGPT = Falso
+- Barbie esce al cinema = Vero
+- I Måneskin vincono l'Eurovision = Falso
+- Il Napoli rivince lo scudetto dopo 33 anni = Vero
+- Prime immagini del James Webb = Falso
+- La Finlandia entra nella NATO = Vero
+- Cristoforetti comandante della ISS = Falso
+
+Cartoni per bimbi: in quale lo trovi?
+- George = Peppa Pig
+- Chase = Paw Patrol
+- Bingo = Bluey
+- Gattoboy = Super Pigiamini (PJ Masks)
+- Polpetta = 44 Gatti
+- Flop = Bing
+- JJ = CoComelon
+- Percy = Il trenino Thomas
+- Elly l'elefantina = Pocoyo
+- Laa-Laa = Teletubbies
+
+Curiosità: è vero?
+- D'estate la Torre Eiffel si allunga = Vero
+- La Muraglia cinese si vede dalla Luna = Falso
+- L'unicorno è l'animale nazionale scozzese = Vero
+- Einstein andava male in matematica = Falso
+- La Nintendo è nata nell'Ottocento = Vero
+- I vichinghi avevano elmi con le corna = Falso
+- Oxford è più antica dell'impero azteco = Vero
+- Napoleone era molto basso per l'epoca = Falso
+- Per la botanica la banana è una bacca = Vero
+- Per la botanica la fragola è una bacca = Falso
+
+Chi era il volto della trasmissione?
+- Quark = Piero Angela
+- Passaparola = Gerry Scotti
+- Sarabanda = Enrico Papi
+- Carràmba! Che sorpresa = Raffaella Carrà
+- Lascia o raddoppia? = Mike Bongiorno
+- Indietro tutta! = Renzo Arbore
+- Portobello = Enzo Tortora
+- Non è mai troppo tardi = Alberto Manzi
+- Colpo grosso = Umberto Smaila
+- La bustarella = Ettore Andenna
+
+In quale serie TV?
+- Walter White = Breaking Bad
+- Tyrion Lannister = Il Trono di Spade
+- Undici (Eleven) = Stranger Things
+- Sheldon Cooper = The Big Bang Theory
+- Don Draper = Mad Men
+- Desmond Hume = Lost
+- Dale Cooper = Twin Peaks
+- Rust Cohle = True Detective
+- Kendall Roy = Succession
+- Omar Little = The Wire
+
+Chi si nasconde dietro il vero nome?
+- Stefani Germanotta = Lady Gaga
+- Farrokh Bulsara = Freddie Mercury
+- Carlo Pedersoli = Bud Spencer
+- Mario Girotti = Terence Hill
+- Sofia Scicolone = Sophia Loren
+- Norma Jeane Mortenson = Marilyn Monroe
+- Reginald Dwight = Elton John
+- Gordon Sumner = Sting
+- Archibald Leach = Cary Grant
+- Krishna Bhanji = Ben Kingsley
+
+# Cucina
+
+Di quale Paese è tipico?
+- Smørrebrød = Danimarca
+- Khachapuri = Georgia
+- Goulash = Ungheria
+- Nasi goreng = Indonesia
+- Colcannon = Irlanda
+- Pad thai = Thailandia
+- Pierogi = Polonia
+- Ceviche = Perù
+- Poutine = Canada
+- Haggis = Scozia
+
+Di quale regione è tipico?
+- Crapiata = Basilicata
+- Pallotte cacio e ova = Abruzzo
+- Canederli = Trentino-Alto Adige
+- Culurgiones = Sardegna
+- Frico = Friuli-Venezia Giulia
+- Ribollita = Toscana
+- Orecchiette = Puglia
+- Bagna cauda = Piemonte
+- Olive all'ascolana = Marche
+- 'Nduja = Calabria
+
+Qual è l'ingrediente base?
+- Hummus = Ceci
+- Guacamole = Avocado
+- Tofu = Soia
+- Marzapane = Mandorle
+- Tahina = Sesamo
+- Baba ganoush = Melanzane
+- Tapioca = Manioca
+- Mezcal = Agave
+- Seitan = Glutine di frumento
+- Soba = Grano saraceno
+
+Cocktail: qual è l'alcolico base?
+- Mojito = Rum
+- Margarita = Tequila
+- Moscow Mule = Vodka
+- Bellini = Prosecco
+- Caipirinha = Cachaça
+- Gimlet = Gin
+- Pisco Sour = Pisco
+- Manhattan = Whiskey (rye o bourbon)
+- Sidecar = Cognac
+- Penicillin = Scotch whisky
+
+In quale regione nasce il vino?
+- Barolo = Piemonte
+- Chianti = Toscana
+- Amarone = Veneto
+- Franciacorta = Lombardia
+- Primitivo di Manduria = Puglia
+- Vermentino di Gallura = Sardegna
+- Sagrantino = Umbria
+- Taurasi = Campania
+- Cirò = Calabria
+- Aglianico del Vulture = Basilicata
+
+Formaggi: di quale Paese è?
+- Feta = Grecia
+- Emmental = Svizzera
+- Brie = Francia
+- Gouda = Paesi Bassi
+- Manchego = Spagna
+- Halloumi = Cipro
+- Paneer = India
+- Havarti = Danimarca
+- Jarlsberg = Norvegia
+- Oscypek = Polonia
+
+Birre: di quale Paese è il marchio?
+- Guinness = Irlanda
+- Heineken = Paesi Bassi
+- Corona = Messico
+- Carlsberg = Danimarca
+- Asahi = Giappone
+- Pilsner Urquell = Repubblica Ceca
+- Chimay = Belgio
+- Singha = Thailandia
+- Efes = Turchia
+- Quilmes = Argentina
+
+Formaggi italiani: in quale regione?
+- Asiago = Veneto
+- Fontina = Valle d'Aosta
+- Burrata = Puglia
+- Squacquerone = Emilia-Romagna
+- Castelmagno = Piemonte
+- Montasio = Friuli-Venezia Giulia
+- Puzzone di Moena = Trentino-Alto Adige
+- Provolone del Monaco = Campania
+- Formai de mut = Lombardia
+- Canestrato di Moliterno = Basilicata
+
+Dolci: di quale Paese è?
+- Sachertorte = Austria
+- Brownie = Stati Uniti
+- Churros = Spagna
+- Mochi = Giappone
+- Pastel de nata = Portogallo
+- Stroopwafel = Paesi Bassi
+- Gulab jamun = India
+- Brigadeiro = Brasile
+- Lamington = Australia
+- Kürtőskalács = Ungheria
+
+# Storia e numeri
+
+Storia: chi fu?
+- Attraversò il Rubicone = Giulio Cesare
+- Passò le Alpi con gli elefanti = Annibale
+- Affisse le 95 tesi = Martin Lutero
+- Fu incoronato la notte di Natale dell'800 = Carlo Magno
+- Conquistò l'impero inca = Francisco Pizarro
+- Prese Costantinopoli nel 1453 = Maometto II
+- Sparò a Francesco Ferdinando a Sarajevo = Gavrilo Princip
+- Uccise re Umberto I = Gaetano Bresci
+- Pugnalò Marat nella vasca = Charlotte Corday
+- Firmò per l'Italia l'armistizio di Cassibile = Giuseppe Castellano
+
+In che anno è successo?
+> ±5, prima del 1900 ±10
+- Trattato di Tordesillas = 1494
+- Pace di Vestfalia = 1648
+- Inizia la Guerra dei Trent'anni = 1618
+- Presa della Bastiglia = 1789
+- Caduta di Costantinopoli = 1453
+- Battaglia di Lepanto = 1571
+- Nasce la Repubblica Italiana = 1946
+- Monete e banconote in euro = 2002
+- Disastro di Chernobyl = 1986
+- Battaglia di Waterloo = 1815
+
+Quanto vale in cifre?
+- DCCLXXXIX = 789
+- XL = 40
+- MCMXCIX = 1999
+- XC = 90
+- CDXLIV = 444
+- CD = 400
+- D = 500
+- MDCXLVIII = 1648
+- MCM = 1900
+- MMXX = 2020
+
+Quanti anni di nozze?
+- Carta = 1
+- Platino = 75
+- Stagno = 10
+- Corallo = 35
+- Zaffiro = 45
+- Argento = 25
+- Perle = 30
+- Rubino = 40
+- Oro = 50
+- Diamante = 60
+
+Chi vinse la battaglia?
+- Waterloo = Wellington e Blücher (inglesi e prussiani)
+- Canne = Annibale (Cartaginesi)
+- Austerlitz = Napoleone
+- Legnano = Lega Lombarda
+- Azio = Ottaviano
+- Hastings = Guglielmo il Conquistatore
+- Adua = Etiopi (Menelik II)
+- Gaugamela = Alessandro Magno
+- Azincourt = Inglesi (Enrico V)
+- Manzicerta = Turchi selgiuchidi
+
+Di quale Paese fu leader?
+- Tito = Jugoslavia
+- Nicolae Ceaușescu = Romania
+- Salvador Allende = Cile
+- Gamal Abdel Nasser = Egitto
+- Pol Pot = Cambogia
+- António Salazar = Portogallo
+- Enver Hoxha = Albania
+- Sukarno = Indonesia
+- Patrice Lumumba = Congo (Kinshasa)
+- Thomas Sankara = Burkina Faso
+
+Quale conflitto chiuse?
+- Trattato di Versailles = Prima guerra mondiale
+- Accordi di Parigi (1973) = Guerra del Vietnam
+- Accordi di Dayton = Guerra in Bosnia
+- Accordo del Venerdì Santo = Conflitto nordirlandese
+- Pace di Vestfalia = Guerra dei Trent'anni
+- Accordi di Évian = Guerra d'Algeria
+- Pace di Utrecht = Successione spagnola
+- Trattato di Nanchino = Prima guerra dell'oppio
+- Trattato di Portsmouth (1905) = Guerra russo-giapponese
+- Cateau-Cambrésis = Guerre d'Italia
+
+# Lingue e cultura generale
+
+Quale moneta si usa?
+- Mongolia = Tugrik
+- Vietnam = Dong
+- Ungheria = Fiorino
+- Ghana = Cedi
+- Polonia = Zloty
+- Kazakistan = Tenge
+- Russia = Rublo
+- Danimarca = Corona
+- Thailandia = Baht
+- Turchia = Lira
+
+Quale divinità greca?
+- Vendetta = Nemesi
+- Sonno = Ipno
+- Focolare = Estia
+- Arcobaleno = Iride
+- Fuoco e fucina = Efesto
+- Aurora = Eos
+- Saggezza = Atena
+- Messaggero degli dei = Ermes
+- Oltretomba = Ade
+- Raccolti = Demetra
+
+In che lingua è questo grazie?
+- Köszönöm = Ungherese
+- Dziękuję = Polacco
+- Terima kasih = Indonesiano o malese
+- Obrigado = Portoghese
+- Arigatō = Giapponese
+- Spasibo = Russo
+- Efcharistó = Greco
+- Tack = Svedese
+- Kiitos = Finlandese
+- Teşekkürler = Turco
+
+Come finisce il proverbio?
+- Chi va al mulino = s'infarina
+- Carta canta = e villan dorme
+- Chi va piano = va sano e va lontano
+- Rosso di sera = bel tempo si spera
+- Tanto va la gatta al lardo = che ci lascia lo zampino
+- Chi pecora si fa = il lupo se la mangia
+- Una rondine = non fa primavera
+- Chi la fa = l'aspetti
+- A caval donato = non si guarda in bocca
+- Chi ha il pane = non ha i denti
+
+Dove è nata la marca di auto?
+- Koenigsegg = Svezia
+- Škoda = Repubblica Ceca
+- Seat = Spagna
+- Rimac = Croazia
+- Kia = Corea del Sud
+- Dacia = Romania
+- Mahindra = India
+- Opel = Germania
+- Holden = Australia
+- Proton = Malesia
+
+Paura di che cosa?
+- Ailurofobia = Gatti
+- Coulrofobia = Pagliacci
+- Tripofobia = Buchi ravvicinati
+- Agorafobia = Spazi aperti
+- Ornitofobia = Uccelli
+- Ofidiofobia = Serpenti
+- Pogonofobia = Barbe
+- Xenofobia = Stranieri
+- Emofobia = Sangue
+- Nictofobia = Buio
+
+Di che elemento è il segno?
+- Chi nasce il 29 febbraio = Acqua
+- Chi nasce il 1° novembre = Acqua
+- Chi nasce il 2 giugno = Aria
+- Chi nasce a Ferragosto = Fuoco
+- Sagittario = Fuoco
+- Vergine = Terra
+- Bilancia = Aria
+- Scorpione = Acqua
+- Capricorno = Terra
+- Acquario = Aria
+
+Da quale lingua arriva la parola?
+- Tsunami = Giapponese
+- Sauna = Finlandese
+- Yogurt = Turco
+- Robot = Ceco
+- Zucchero = Arabo
+- Igloo = Inuit
+- Geyser = Islandese
+- Shampoo = Hindi
+- Cioccolato = Nahuatl (azteco)
+- Tabù = Polinesiano (tongano)
+
+Ha vinto un Nobel?
+- Bob Dylan = Vero
+- Gandhi = Falso
+- Dario Fo = Vero
+- Umberto Eco = Falso
+- Winston Churchill = Vero
+- Lev Tolstoj = Falso
+- Grazia Deledda = Vero
+- Dmitrij Mendeleev = Falso
+- Giulio Natta = Vero
+- Jorge Luis Borges = Falso
+
+# Informatica e internet
+
+Informatica: chi lo creò?
+- Facebook = Mark Zuckerberg
+- Linux = Linus Torvalds
+- World Wide Web = Tim Berners-Lee
+- Wikipedia = Jimmy Wales e Larry Sanger
+- Bitcoin = Satoshi Nakamoto
+- Python = Guido van Rossum
+- Il mouse = Doug Engelbart
+- TCP/IP = Vint Cerf e Bob Kahn
+- Java = James Gosling
+- JavaScript = Brendan Eich
+
+Informatica: che cosa contiene il file?
+- .mp3 = Musica o audio
+- .zip = Archivio compresso
+- .epub = Libro elettronico
+- .csv = Tabella di dati
+- .srt = Sottotitoli
+- .ttf = Carattere tipografico
+- .stl = Modello 3D
+- .gpx = Traccia GPS
+- .ics = Evento del calendario
+- .vcf = Contatto della rubrica
+
+Tecnologia: in quale Paese è nata?
+- Spotify = Svezia
+- Tetris = Unione Sovietica
+- Linux = Finlandia
+- BlackBerry = Canada
+- Skype = Estonia
+- VLC (il lettore video) = Francia
+- Raspberry Pi = Regno Unito
+- Waze = Israele
+- Canva = Australia
+- Opera (il browser) = Norvegia
+
+Computer e internet: è vero?
+- Bluetooth prende il nome da un re vichingo = Vero
+- Wi-Fi è l'abbreviazione di Wireless Fidelity = Falso
+- Il primo sito web è nato al CERN = Vero
+- Il linguaggio Python prende il nome dal serpente = Falso
+- CAPTCHA è un acronimo = Vero
+- In incognito il provider non vede i siti visitati = Falso
+- La chiocciola @ esisteva prima dell'e-mail = Vero
+- La tastiera QWERTY è nata con i computer = Falso
+- La NASA usò un calcolatore Olivetti per l'Apollo = Vero
+- Internet e web sono la stessa cosa = Falso
+
+# Animali e piante
+
+Che animale è, in latino?
+- Canis lupus = Lupo
+- Vulpes vulpes = Volpe
+- Sus scrofa = Cinghiale
+- Mus musculus = Topo domestico
+- Hirundo rustica = Rondine
+- Meles meles = Tasso
+- Pica pica = Gazza
+- Dama dama = Daino
+- Strix aluco = Allocco
+- Gulo gulo = Ghiottone
+
+Che tipo di animale è?
+- Cavalluccio marino = Pesce
+- Axolotl = Anfibio
+- Pesciolino d'argento = Insetto
+- Orbettino = Rettile
+- Porcellino di terra = Crostaceo
+- Kakapo = Uccello
+- Nudibranco = Mollusco
+- Fossa = Mammifero
+- Cetriolo di mare = Echinoderma
+- Solifugo = Aracnide
+
+Animali da record: chi è?
+- Il più veloce a terra = Ghepardo
+- Il più veloce in picchiata = Falco pellegrino
+- Il pesce più grande = Squalo balena
+- Il roditore più grande = Capibara
+- La più grande apertura alare = Albatro urlatore
+- Il serpente velenoso più lungo = Cobra reale
+- La migrazione più lunga = Sterna artica
+- L'uccello più piccolo = Colibrì di Elena
+- Il vertebrato più longevo = Squalo della Groenlandia
+- Tra gli uccelli, uovo enorme rispetto al corpo = Kiwi
+
+Quale parte della pianta usiamo?
+- Carota = Radice
+- Patata = Tubero
+- Cipolla = Bulbo
+- Pinolo = Seme
+- Cannella = Corteccia
+- Sedano = Gambo (piccioli)
+- Zenzero = Rizoma
+- Cappero = Bocciolo
+- Carciofo = Fiore non ancora aperto
+- Zafferano = Stimmi del fiore
+
+A quale animale si riferisce l'aggettivo?
+- Suino = Maiale
+- Ovino = Pecora
+- Equino = Cavallo
+- Ittico = Pesce
+- Bovino = Bue
+- Leporino = Lepre
+- Apistico = Ape
+- Murino = Topo
+- Anserino = Oca
+- Ofidico = Serpente
+
+Che cosa mangia soprattutto?
+- Koala = Foglie di eucalipto
+- Panda gigante = Bambù
+- Formichiere = Formiche e termiti
+- Colibrì = Nettare
+- Pipistrello vampiro = Sangue
+- Balenottera azzurra = Krill
+- Baco da seta = Foglie di gelso
+- Iguana marina = Alghe
+- Crociere (uccello) = Semi di conifere
+- Gipeto = Ossa
+
+# Politica italiana
+
+Chi era presidente del Consiglio?
+- Lockdown, marzo 2020 = Giuseppe Conte
+- Vittoria a Wembley, luglio 2021 = Mario Draghi
+- Mondiale di Berlino, luglio 2006 = Romano Prodi
+- Apertura dell'Expo, 2015 = Matteo Renzi
+- Mondiali in USA, luglio 1994 = Silvio Berlusconi
+- Chernobyl, aprile 1986 = Bettino Craxi
+- Costa Concordia, gennaio 2012 = Mario Monti
+- Mondiale in Spagna, luglio 1982 = Giovanni Spadolini
+- Guerra in Kosovo, primavera 1999 = Massimo D'Alema
+- Arresto di Riina, gennaio 1993 = Giuliano Amato
+
+Chi ha fondato il partito?
+- Forza Italia = Silvio Berlusconi
+- Lega Nord = Umberto Bossi
+- Movimento 5 Stelle = Grillo e Casaleggio
+- Italia Viva = Matteo Renzi
+- Italia dei Valori = Antonio Di Pietro
+- Azione = Carlo Calenda
+- Scelta Civica = Mario Monti
+- UDEUR = Clemente Mastella
+- La Rete = Leoluca Orlando
+- Possibile = Giuseppe Civati
+
+Di che cosa si occupa la legge?
+- Basaglia = Chiusura dei manicomi
+- Merlin = Chiusura delle case chiuse
+- Fornero = Pensioni
+- Bossi-Fini = Immigrazione
+- Cirinnà = Unioni civili
+- Sirchia = Divieto di fumo nei locali
+- Fortuna-Baslini = Divorzio
+- Biagi = Lavoro
+- Mammì = Televisioni
+- Golfo-Mosca = Quote di genere nelle società
+
+Chi era presidente della Repubblica?
+- Inizio della pandemia, 2020 = Sergio Mattarella
+- Mondiale in Spagna, 1982 = Sandro Pertini
+- Mondiale di Berlino, 2006 = Giorgio Napolitano
+- Debutto delle monete in euro, 2002 = Carlo Azeglio Ciampi
+- Caduta del Muro di Berlino, 1989 = Francesco Cossiga
+- Primo governo Berlusconi, 1994 = Oscar Luigi Scalfaro
+- Rapimento Moro, marzo 1978 = Giovanni Leone
+- Alluvione di Firenze, 1966 = Giuseppe Saragat
+- Disastro del Vajont, 1963 = Antonio Segni
+- Olimpiadi di Roma, 1960 = Giovanni Gronchi
+
+Di quale partito fu un leader?
+- Aldo Moro = Democrazia Cristiana
+- Enrico Berlinguer = Partito Comunista Italiano
+- Bettino Craxi = Partito Socialista Italiano
+- Giorgio Almirante = Movimento Sociale Italiano
+- Marco Pannella = Partito Radicale
+- Fausto Bertinotti = Rifondazione Comunista
+- Ugo La Malfa = Partito Repubblicano
+- Giuseppe Saragat = Socialdemocratici (PSDI)
+- Giovanni Malagodi = Partito Liberale
+- Mario Capanna = Democrazia Proletaria
+
+Politica italiana: è vero?
+- Cicciolina fu eletta deputata = Vero
+- Enrico Berlinguer fu presidente del Consiglio = Falso
+- Il nucleare fu fermato dopo un referendum del 1987 = Vero
+- Nel 1946 la monarchia vinse nel Nord Italia = Falso
+- Tina Anselmi fu la prima donna ministro = Vero
+- Le italiane votano solo dagli anni Cinquanta = Falso
+- Napolitano fu il primo presidente rieletto = Vero
+- La riforma costituzionale di Renzi passò al referendum = Falso
+- Dal 2022 deputati e senatori eletti sono 600 = Vero
+- Una donna è già stata presidente della Repubblica = Falso
+
+# Invenzioni e marchi
+
+In quale Paese è nato il marchio?
+- LEGO = Danimarca
+- Zara = Spagna
+- Samsung = Corea del Sud
+- Red Bull = Austria
+- Bic = Francia
+- Havaianas = Brasile
+- Asus = Taiwan
+- Logitech = Svizzera
+- Billabong = Australia
+- Bata = Repubblica Ceca (allora Austria-Ungheria)
+
+Chi l'ha inventato o brevettato?
+- Dinamite = Alfred Nobel
+- Stampa a caratteri mobili in Europa = Johannes Gutenberg
+- Pila = Alessandro Volta
+- Telefono, brevetto del 1876 = Alexander Graham Bell
+- Mongolfiera = Fratelli Montgolfier
+- Penna a sfera = László Bíró
+- Motore a scoppio, 1853-54 = Barsanti e Matteucci
+- Velcro = George de Mestral
+- Cruciverba = Arthur Wynne
+- Tergicristallo, 1903 = Mary Anderson
+
+Di quale marca è l'auto?
+- Golf = Volkswagen
+- Duna = Fiat
+- Wrangler = Jeep
+- Countach = Lamborghini
+- Stratos = Lancia
+- Ghibli = Maserati
+- Dyane = Citroën
+- Niva = Lada
+- Zonda = Pagani
+- Prinz = NSU
+
+Marchi: da che cosa viene il nome?
+- Nike = Dea greca della vittoria
+- Adidas = Dal fondatore Adi Dassler
+- LEGO = Gioca bene, in danese
+- Google = Googol, un 1 con 100 zeri
+- Samsung = Tre stelle, in coreano
+- Volvo = Io rotolo, in latino
+- Audi = Ascolta, in latino
+- Canon = Kannon, dea della misericordia
+- Asics = Anima sana in corpore sano
+- Häagen-Dazs = Da niente, è inventato
+
+Con che cosa cominciò l'azienda?
+- Nintendo = Carte da gioco
+- Lamborghini = Trattori
+- BMW = Motori d'aereo
+- Nokia = Pasta di legno e carta
+- Toyota = Telai per tessere
+- Peugeot = Seghe e macinacaffè
+- Colgate = Sapone e candele
+- Samsung = Alimentari, come il pesce secco
+- Mazda = Sughero
+- LG = Creme cosmetiche
+
+Invenzioni: in quale Paese sono nate?
+- Karaoke = Giappone
+- Polvere da sparo = Cina
+- Macchina per il caffè espresso = Italia
+- Cubo di Rubik = Ungheria
+- Fotografia = Francia
+- Cintura di sicurezza a tre punti = Svezia
+- Sportello bancomat = Regno Unito
+- Insulina come farmaco = Canada
+- Scatola nera degli aerei = Australia
+- Lenti a contatto morbide = Cecoslovacchia
+
+Che cosa significa la sigla del marchio?
+- FIAT = Fabbrica Italiana Automobili Torino
+- ENI = Ente Nazionale Idrocarburi
+- BMW = Bayerische Motoren Werke
+- AGIP = Azienda Generale Italiana Petroli
+- H&M = Hennes & Mauritz
+- CONAD = Consorzio Nazionale Dettaglianti
+- UPIM = Unico Prezzo Italiano Milano
+- DHL = Dalsey, Hillblom e Lynn
+- 3M = Minnesota Mining and Manufacturing
+- SMEG = Smalterie Metallurgiche Emiliane Guastalla
+
+# Da bambini
+
+Da bambini: in che anno esce nel mondo?
+> ±3
+- Barbie = 1959
+- Nutella = 1964
+- Kinder Sorpresa = 1974
+- Simon = 1978
+- Commodore 64 = 1982
+- Game Boy = 1989
+- PlayStation = 1994
+- Tamagotchi = 1996
+- Furby = 1998
+- Winx Club = 2004
+
+Cartoni al cinema: in quale film?
+- Maga Magò = La spada nella roccia
+- Romeo er mejo del Colosseo = Gli Aristogatti
+- Sir Biss = Robin Hood
+- Madame Medusa = Le avventure di Bianca e Bernie
+- Rattigan = Basil l'investigatopo
+- Piedino = Alla ricerca della valle incantata
+- Zorba = La gabbianella e il gatto
+- Bartok = Anastasia
+- Gurghi = Taron e la pentola magica
+- Nicodemus = Brisby e il segreto di NIMH
+
+In quale fiaba?
+- Lo specchio parlante = Biancaneve
+- La casetta di marzapane = Hansel e Gretel
+- Il fuso che punge = La bella addormentata
+- Il marchese di Carabas = Il gatto con gli stivali
+- Gli stivali delle sette leghe = Pollicino
+- La paglia filata in oro = Tremotino
+- La sorella Anna alla finestra = Barbablù
+- La scheggia di specchio nell'occhio = La regina delle nevi
+- Le camicie di ortica = I cigni selvatici
+- Falada, il cavallo parlante = La guardiana delle oche
+
+Cartoni in TV: in quale serie?
+- Gargamella = I Puffi
+- Mark Lenders = Holly e Benji
+- Pegasus = I Cavalieri dello Zodiaco
+- Raoul = Ken il guerriero
+- Mirko = Kiss Me Licia
+- Il conte di Fersen = Lady Oscar
+- Actarus = Goldrake
+- Ataru Moroboshi = Lamù
+- Posi e Nega = L'incantevole Creamy
+- Iriza Legan = Candy Candy
+
+Fiabe, versione originale: è vero?
+- Grimm: le sorellastre di Cenerentola si tagliano i piedi = Vero
+- Perrault: il cacciatore salva Cappuccetto Rosso = Falso
+- Grimm: la matrigna di Biancaneve balla in scarpe roventi = Vero
+- Andersen: la sirenetta sposa il principe = Falso
+- Collodi: Pinocchio uccide il Grillo parlante = Vero
+- Grimm: Biancaneve si sveglia con un bacio = Falso
+- Grimm: il principe di Raperonzolo diventa cieco = Vero
+- Grimm: il ranocchio torna principe con un bacio = Falso
+- Basile: Cenerentola uccide la prima matrigna = Vero
+- Grimm: la strega di Hansel e Gretel annega = Falso
+
+Di quale marca è lo slogan?
+- Che mondo sarebbe senza… = Nutella
+- Ti piace vincere facile? = Gratta e Vinci
+- Più lo mandi giù, più ti tira su = Lavazza
+- Liscia, gassata o… = Ferrarelle
+- La potenza è nulla senza controllo = Pirelli
+- Una telefonata allunga la vita = SIP
+- Provare per credere = Aiazzone
+- Contro il logorio della vita moderna = Cynar
+- L'uomo che non deve chiedere mai = Denim
+- Potevamo stupirvi con effetti speciali = Telefunken
+
+Mascotte e personaggi: di chi erano?
+- Prezzemolo = Gardaland
+- L'omino coi baffi = Bialetti
+- Ciao, l'omino tricolore = Mondiali di Italia '90
+- Uan = Bim Bum Bam
+- Dodò = L'albero azzurro
+- Tonio Cartonio = Melevisione
+- Calimero = Detersivo Ava
+- Carmencita = Caffè Paulista (Lavazza)
+- L'ippopotamo Pippo = Pannolini Lines
+- L'uomo in ammollo = Bio Presto
+
+In quale telefilm?
+- Fonzie = Happy Days
+- KITT = Supercar
+- P.E. Baracus = A-Team
+- Dylan McKay = Beverly Hills 90210
+- Carlton Banks = Willy, il principe di Bel-Air
+- Steve Urkel = Otto sotto un tetto
+- Nonna Yetta = La tata
+- Nellie Oleson = La casa nella prateria
+- Higgins = Magnum, P.I.
+- Boss Hogg = Hazzard
+
+Fiabe e favole: di chi è?
+- Il brutto anatroccolo = Hans Christian Andersen
+- Hansel e Gretel = Fratelli Grimm
+- La volpe e l'uva = Esopo
+- Favole al telefono = Gianni Rodari
+- Alice nel Paese delle Meraviglie = Lewis Carroll
+- Il meraviglioso mago di Oz = L. Frank Baum
+- Il principe felice = Oscar Wilde
+- Schiaccianoci e il re dei topi = E. T. A. Hoffmann
+- Lo cunto de li cunti = Giambattista Basile
+- La bella e la bestia (1756) = Madame Leprince de Beaumont
+
+# Fantasy e fantascienza
+
+In quale saga o storia si trova il luogo?
+- Mordor = Il Signore degli Anelli
+- Tatooine = Star Wars
+- Approdo del Re = Il Trono di Spade
+- Pandora = Avatar
+- Arrakis = Dune
+- Fantàsia = La storia infinita
+- Gallifrey = Doctor Who
+- Cair Paravel = Le cronache di Narnia
+- Trantor = Fondazione (Asimov)
+- Magrathea = Guida galattica per gli autostoppisti
+
+Fantasy e fantascienza: chi l'ha scritto?
+- Lo Hobbit = J. R. R. Tolkien
+- Io, robot = Isaac Asimov
+- La guerra dei mondi = H. G. Wells
+- Fahrenheit 451 = Ray Bradbury
+- Dune = Frank Herbert
+- Ubik = Philip K. Dick
+- Solaris = Stanisław Lem
+- Neuromante = William Gibson
+- La mano sinistra delle tenebre = Ursula K. Le Guin
+- Il problema dei tre corpi = Liu Cixin
+
+Robot e computer: in quale film o serie?
+- R2-D2 = Star Wars
+- Bender = Futurama
+- HAL 9000 = 2001: Odissea nello spazio
+- Data = Star Trek
+- Numero 5 = Corto circuito
+- TARS = Interstellar
+- Samantha = Her (Lei)
+- Dolores = Westworld
+- Ava = Ex Machina
+- GERTY = Moon
+
+Il Signore degli Anelli e Lo Hobbit: che cos'è?
+- Legolas = Elfo
+- Gimli = Nano
+- Smaug = Drago
+- Pipino = Hobbit
+- Boromir = Uomo
+- Barbalbero = Ent
+- Shelob = Ragno gigante
+- Ombromanto = Cavallo
+- Gwaihir = Aquila
+- Uglúk = Orco (Uruk-hai)
+
+Il Trono di Spade: che cosa c'è sullo stemma?
+- Stark = Metalupo
+- Lannister = Leone
+- Targaryen = Drago a tre teste
+- Baratheon = Cervo
+- Tyrell = Rosa
+- Greyjoy = Piovra (kraken)
+- Arryn = Falco
+- Tully = Trota
+- Martell = Sole trafitto da una lancia
+- Clegane = Tre cani
+
+# Viaggi e vacanze
+
+Viaggi: di quale città è l'aeroporto?
+- Heathrow = Londra
+- Schiphol = Amsterdam
+- Capodichino = Napoli
+- Fontanarossa = Catania
+- Barajas = Madrid
+- O'Hare = Chicago
+- Haneda = Tokyo
+- Changi = Singapore
+- Suvarnabhumi = Bangkok
+- Galeão = Rio de Janeiro
+
+Vacanze: di quale Paese è l'isola?
+- Bali = Indonesia
+- Zanzibar = Tanzania
+- Madeira = Portogallo
+- Djerba = Tunisia
+- Hvar = Croazia
+- Isola di Pasqua = Cile
+- Boracay = Filippine
+- Jeju = Corea del Sud
+- Bornholm = Danimarca
+- Socotra = Yemen
+
+Da cartolina: in quale Paese?
+- Machu Picchu = Perù
+- Cappadocia = Turchia
+- Cliffs of Moher = Irlanda
+- Baia di Ha Long = Vietnam
+- Laghi di Plitvice = Croazia
+- Salar de Uyuni = Bolivia
+- Milford Sound = Nuova Zelanda
+- Preikestolen = Norvegia
+- Bagan = Birmania (Myanmar)
+- Lalibela = Etiopia
+
+Viaggi: è vero?
+- La Cina ha un solo fuso orario = Vero
+- In Australia si guida a destra = Falso
+- A Singapore è vietato vendere le normali gomme da masticare = Vero
+- L'Islanda fa parte dell'Unione Europea = Falso
+- Istanbul sta su due continenti = Vero
+- Il deserto più grande del mondo è il Sahara = Falso
+- In Giappone la mancia può creare imbarazzo = Vero
+- Reno, in Nevada, è più a est di Los Angeles = Falso
+- Con la sola carta d'identità un turista italiano non entra a Londra = Vero
+- A Panama, dall'Atlantico al Pacifico si naviga verso ovest = Falso
+
+Viaggi: in quale città?
+- Montmartre = Parigi
+- Las Ramblas = Barcellona
+- Ponte Carlo = Praga
+- Gran Bazar = Istanbul
+- Shibuya = Tokyo
+- Alfama = Lisbona
+- Piazza Jemaa el-Fna = Marrakech
+- Nyhavn = Copenaghen
+- La Boca = Buenos Aires
+- Gamla Stan = Stoccolma
+
+# Latino, dialetti e inglese
+
+Che cosa vuol dire in latino?
+- Carpe diem = Cogli l'attimo
+- Cave canem = Attenti al cane
+- Ex novo = Da capo
+- Sine die = Senza una data fissata
+- Cui prodest? = A chi giova?
+- Obtorto collo = Controvoglia
+- Brevi manu = Di persona, a mano
+- Ictu oculi = A colpo d'occhio
+- Absit iniuria verbis = Senza offesa
+- Relata refero = Riferisco ciò che ho sentito
+
+Falsi amici: che cosa vuol dire in inglese?
+- Parents = Genitori
+- Library = Biblioteca
+- Pretend = Fingere
+- Eventually = Alla fine
+- Patent = Brevetto
+- Fastidious = Pignolo
+- Casualty = Vittima (morto o ferito)
+- Ingenuity = Ingegno, inventiva
+- Egregious = Madornale, pessimo
+- Noisome = Puzzolente, nocivo
+
+Dialetti: in quale regione si dice?
+- Guaglione (ragazzo) = Campania
+- Bischero (sciocco) = Toscana
+- Mona (sciocco) = Veneto
+- Belin (intercalare) = Liguria
+- Ajò (andiamo) = Sardegna
+- Caruso (ragazzo) = Sicilia
+- Umarell (pensionato da cantiere) = Emilia-Romagna
+- Bogianen (chi non si muove) = Piemonte
+- Frut (bambino) = Friuli-Venezia Giulia
+- Uagnone (ragazzo) = Puglia
+
+Modi di dire inglesi: che cosa vuol dire?
+- It's raining cats and dogs = Piove a catinelle
+- Piece of cake = Facilissimo
+- Once in a blue moon = A ogni morte di papa
+- Spill the beans = Vuotare il sacco
+- Under the weather = Un po' malato
+- Kick the bucket = Tirare le cuoia
+- Bite the bullet = Stringere i denti
+- Red herring = Falsa pista
+- White elephant = Bene costoso e inutile
+- Bob's your uncle = Ed ecco fatto
+
+Parole difficili: che cosa vuol dire?
+- Luculliano = Abbondante, da banchetto
+- Lapalissiano = Ovvio
+- Desueto = Non più in uso
+- Smargiasso = Spaccone
+- Fedifrago = Traditore
+- Pedissequo = Che imita senza originalità
+- Sicumera = Presunzione
+- Esiziale = Rovinoso, mortale
+- Apodittico = Indiscutibile
+- Icastico = Incisivo, che rende l'immagine
+
+Dall'inglese britannico all'americano: come si dice?
+- Lift (ascensore) = Elevator
+- Flat (appartamento) = Apartment
+- Autumn (autunno) = Fall
+- Lorry (camion) = Truck
+- Courgette (zucchina) = Zucchini
+- Boot (bagagliaio) = Trunk
+- Nappy (pannolino) = Diaper
+- Dummy (ciuccio) = Pacifier
+- Spanner (chiave inglese) = Wrench
+- Drawing pin (puntina) = Thumbtack
+
+Parole dei dialetti: che cosa vuol dire?
+- Ghe pensi mi (Milano) = Ci penso io
+- Pennica (Roma) = Pisolino
+- Pirla (Lombardia) = Sciocco
+- Mandi (Friuli) = Ciao
+- Sgarrupato (Napoli) = Malandato
+- Eja (Sardegna) = Sì
+- Rusco (Bologna) = Spazzatura
+- Cinno (Bologna) = Ragazzino
+- Camurrìa (Sicilia) = Seccatura
+- Cecagna (Roma) = Sonnolenza
+
+Frasi celebri: a chi si attribuisce?
+- Veni, vidi, vici = Giulio Cesare
+- I have a dream = Martin Luther King
+- Penso, dunque sono = Cartesio
+- Eppur si muove = Galileo Galilei
+- Obbedisco = Giuseppe Garibaldi
+- Datemi una leva e solleverò il mondo = Archimede
+- Dio è morto = Friedrich Nietzsche
+- Cartagine dev'essere distrutta = Catone il Censore
+- Parigi val bene una messa = Enrico IV di Francia
+- L'inferno sono gli altri = Jean-Paul Sartre
+
+Inglese: che animale è?
+- Squirrel = Scoiattolo
+- Seal = Foca
+- Toad = Rospo
+- Hedgehog = Riccio
+- Mole = Talpa
+- Otter = Lontra
+- Moth = Falena
+- Badger = Tasso
+- Magpie = Gazza
+- Stoat = Ermellino
+
+# Matematica e logica
+
+A mente, senza carta: quanto fa?
+- 15% di 80 = 12
+- 17 × 6 = 102
+- 2 alla decima = 1024
+- 99² − 98² = 197
+- Somma dei numeri da 1 a 100 = 5050
+- Strette di mano fra 10 persone = 45
+- Numeri primi minori di 50 = 15
+- Diagonali di un decagono = 35
+- 111 × 111 = 12321
+- Zeri finali di 25 fattoriale = 6
+
+Probabilità e statistica: è vero?
+- Tra 23 persone, due nate lo stesso giorno: oltre il 50% = Vero
+- Dopo 5 rossi alla roulette il nero è più probabile = Falso
+- Con due dadi la somma più probabile è 7 = Vero
+- Metà delle persone sta sempre sotto la media = Falso
+- Tre porte, un premio: dopo l'indizio conviene cambiare = Vero
+- Con 4 figli, il caso più probabile è 2 maschi e 2 femmine = Falso
+- Quattro lanci di dado: almeno un 6 oltre metà delle volte = Vero
+- Al SuperEnalotto 1-2-3-4-5-6 esce meno di altre sestine = Falso
+- Una cura può vincere in ogni gruppo e perdere nel totale = Vero
+- Test preciso al 99%: se è positivo, sei malato al 99% = Falso
+
+Numeri e geometria: quanti sono?
+- Zeri in un miliardo = 9
+- Spigoli di un cubo = 12
+- Assi di simmetria di un quadrato = 4
+- Secondi in un giorno = 86400
+- Modi di mettere in fila 5 persone = 120
+- Divisori di 36 = 9
+- Gradi della somma degli angoli di un ottagono = 1080
+- Facce del classico pallone da calcio = 32
+- Vertici di un dodecaedro = 20
+- Quadrati di ogni misura su una scacchiera = 204
+
+Geometria: come si chiama?
+- Lato opposto all'angolo retto = Ipotenusa
+- Triangolo con tre lati diversi = Scaleno
+- Segmento fra due punti di una circonferenza = Corda
+- Solido a forma di ciambella = Toro
+- Dove si incontrano le mediane = Baricentro
+- Dove si incontrano le altezze = Ortocentro
+- Dove si incontrano le bisettrici = Incentro
+- Poligono con 20 lati = Icosagono
+- Curva di una catena appesa = Catenaria
+- Superficie con una sola faccia = Nastro di Möbius
+
+# Giochi e fumetti
+
+Giochi da tavolo e carte: quanti sono?
+- Caselle della scacchiera = 64
+- Punti in una mano di briscola = 120
+- Punti sulle facce di un dado = 21
+- Tessere del domino classico = 28
+- Caselle del Monopoli = 40
+- Territori del Risiko = 42
+- Carte dei tarocchi = 78
+- Pedine a testa nel backgammon = 15
+- Tessere del mahjong cinese = 144
+- Incroci sul tavoliere del go = 361
+
+Chi ha creato il fumetto?
+- Diabolik = Angela e Luciana Giussani
+- Dragon Ball = Akira Toriyama
+- Mafalda = Quino
+- Tintin = Hergé
+- Dylan Dog = Tiziano Sclavi
+- Lupo Alberto = Silver
+- Rat-Man = Leo Ortolani
+- Valentina = Guido Crepax
+- Calvin e Hobbes = Bill Watterson
+- Maus = Art Spiegelman
+
+In quale videogioco?
+- Luigi = Super Mario
+- Lara Croft = Tomb Raider
+- Blinky, Pinky, Inky e Clyde = Pac-Man
+- Creeper = Minecraft
+- Link = The Legend of Zelda
+- Solid Snake = Metal Gear
+- Kratos = God of War
+- Guybrush Threepwood = Monkey Island
+- Gordon Freeman = Half-Life
+- GLaDOS = Portal
+
+In quale fumetto?
+- Linus = Peanuts
+- Eva Kant = Diabolik
+- Kit Carson = Tex
+- Groucho = Dylan Dog
+- Il Numero Uno = Alan Ford
+- Rasputin = Corto Maltese
+- Cico = Zagor
+- Rastapopoulos = Tintin
+- Java = Martin Mystère
+- Legs Weaver = Nathan Never
+
+In quale gioco da tavolo o di carte?
+- Parco della Vittoria = Monopoli
+- Kamchatka = Risiko
+- Settebello = Scopa
+- Arrocco = Scacchi
+- Colonnello Mustard = Cluedo
+- Dungeon Master = Dungeons & Dragons
+- Il veggente contro i lupi = Lupus in Tabula
+- Mana = Magic
+- Meeple in un campo = Carcassonne
+- Atari, pietre quasi catturate = Go
+
+Topolinia e Paperopoli: come si chiama in inglese?
+- Paperino = Donald Duck
+- Pippo = Goofy
+- Paperon de' Paperoni = Scrooge McDuck
+- Gambadilegno = Pete
+- Banda Bassotti = Beagle Boys
+- Amelia = Magica De Spell
+- Archimede = Gyro Gearloose
+- Gastone = Gladstone Gander
+- Macchia Nera = Phantom Blot
+- Paperoga = Fethry Duck
+
+In quale Paese è nato il gioco?
+- Monopoly = Stati Uniti
+- Scacchi = India
+- Cluedo = Regno Unito
+- Shogi = Giappone
+- Go = Cina
+- Catan = Germania
+- Bang! = Italia
+- Dixit = Francia
+- Carrom, biliardo con le dita = India
+- Kubb, con i pezzi di legno = Svezia
+
+Fumetti: di quale eroe è il nemico?
+- Joker = Batman
+- Lex Luthor = Superman
+- Goblin = Spider-Man
+- Loki = Thor
+- Magneto = X-Men
+- Teschio Rosso = Capitan America
+- Dottor Destino = Fantastici Quattro
+- Il Mandarino = Iron Man
+- Cheetah = Wonder Woman
+- Sinestro = Lanterna Verde
+
+# Corpo, miti e leggende
+
+Dove si trova nel corpo?
+- Rotula = Ginocchio
+- Cornea = Occhio
+- Staffa = Orecchio
+- Omero = Braccio
+- Valvola mitrale = Cuore
+- Ulna = Avambraccio
+- Astragalo = Caviglia
+- Osso ioide = Collo
+- Glomeruli = Reni
+- Isole di Langerhans = Pancreas
+
+Di quale popolo antico è la divinità?
+- Anubi = Egizi
+- Thor = Vichinghi
+- Quetzalcoatl = Aztechi
+- Inti = Inca
+- Amaterasu = Giapponesi
+- Ishtar = Babilonesi
+- Epona = Celti
+- Tinia = Etruschi
+- Perun = Slavi
+- Reitia = Veneti antichi
+
+Di che cosa si occupa il medico?
+- Otorino = Orecchie, naso e gola
+- Geriatra = Anziani
+- Ematologo = Sangue
+- Nefrologo = Reni
+- Epatologo = Fegato
+- Fisiatra = Riabilitazione
+- Angiologo = Vasi sanguigni
+- Flebologo = Vene
+- Foniatra = Voce e linguaggio
+- Algologo = Dolore
+
+Miti greci: chi fu?
+- Uccise Medusa = Perseo
+- Uccise il Minotauro = Teseo
+- Rubò il fuoco agli dei = Prometeo
+- Costruì il Labirinto = Dedalo
+- Risolse l'enigma della Sfinge = Edipo
+- Sfidò Atena al telaio = Aracne
+- Uccise la Chimera = Bellerofonte
+- Fu mutato in cervo da Artemide = Atteone
+- Uccise Argo dai cento occhi = Ermes
+- Vinse Atalanta con le mele d'oro = Ippomene (o Melanione)
+
+Corpo umano: è vero?
+- L'osso più piccolo è nell'orecchio = Vero
+- Usiamo solo il 10% del cervello = Falso
+- Un neonato ha più ossa di un adulto = Vero
+- Le unghie crescono dopo la morte = Falso
+- Il fegato può rigenerarsi = Vero
+- Il sangue nelle vene è blu = Falso
+- La sera siamo più bassi che al mattino = Vero
+- Ogni zona della lingua sente un solo sapore = Falso
+- Lo stomaco produce acido cloridrico = Vero
+- Radersi fa ricrescere i peli più spessi = Falso
+
+Creature leggendarie: da dove vengono?
+- Leprecauno = Irlanda
+- Yeti = Himalaya
+- Krampus = Alpi orientali
+- Baba Jaga = Russia
+- Golem = Praga
+- Chupacabra = Porto Rico
+- Kappa = Giappone
+- Anguana = Veneto e Dolomiti
+- Bunyip = Australia
+- Mokele-mbembe = Congo
+
+# Montagna
+
+Alpinismo: chi ci riuscì per primo?
+- Everest = Hillary e Tenzing
+- Tutti i 14 ottomila = Reinhold Messner
+- K2 = Compagnoni e Lacedelli
+- Cervino = Edward Whymper
+- Monte Bianco = Balmat e Paccard
+- El Capitan in solitaria senza corda = Alex Honnold
+- Everest, prima donna = Junko Tabei
+- Nanga Parbat = Hermann Buhl
+- Gasherbrum IV = Bonatti e Mauri
+- Pelmo, prima salita ufficiale = John Ball
+
+Qual è la cima più alta?
+- Giappone = Fuji
+- Dolomiti = Marmolada
+- Appennini = Gran Sasso (Corno Grande)
+- Sud America = Aconcagua
+- Nord America = Denali (McKinley)
+- Austria = Grossglockner
+- Spagna = Teide
+- Germania = Zugspitze
+- Altopiano di Asiago = Cima Dodici
+- Sardegna = Punta La Marmora
+
+# Economia e moda
+
+Borsa: di quale Paese è l'indice?
+- FTSE MIB = Italia
+- Dow Jones = Stati Uniti
+- DAX = Germania
+- Nikkei 225 = Giappone
+- CAC 40 = Francia
+- IBEX 35 = Spagna
+- Ibovespa = Brasile
+- KOSPI = Corea del Sud
+- Sensex = India
+- OMXS30 = Svezia
+
+Moda: che cos'è?
+- Trench = Impermeabile
+- Chino = Pantaloni
+- Clutch = Borsetta a mano
+- Espadrillas = Scarpe con suola di corda
+- Bolero = Giacchino corto
+- Montgomery = Cappotto con gli alamari
+- Cloche = Cappello a campana
+- Slingback = Scarpa col cinturino sul tallone
+- Brogue = Scarpa coi forellini
+- Jabot = Volant sul petto
+
+# Misteri e santi
+
+Misteri celebri: dove?
+- Jack lo Squartatore = Londra
+- Il mostro di Loch Ness = Scozia
+- Killer dello Zodiaco = California
+- Linee di Nazca = Perù
+- L'incidente di Roswell = Nuovo Messico (USA)
+- L'esplosione di Tunguska = Siberia
+- Passo Dyatlov = Monti Urali
+- Il tesoro di Oak Island = Canada
+- L'uomo di Somerton = Australia
+- La donna di Isdal = Norvegia
+
+Di quale città è il santo patrono?
+- Ambrogio = Milano
+- Gennaro = Napoli
+- Nicola = Bari
+- Petronio = Bologna
+- Rosalia = Palermo
+- Zeno = Verona
+- Giusto = Trieste
+- Oronzo = Lecce
+- Vigilio = Trento
+- Ciriaco = Ancona
+
