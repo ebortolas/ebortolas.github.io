@@ -38,7 +38,7 @@ Che paese è, in cimbro?
 - Kan Zune = Cesuna
 - Ghenebe = Enego
 - Roan = Canove
-- Kamprube = Camporovere
+- Kamparube = Camporovere
 - Kunka = Treschè Conca
 - Toballe = Mezzaselva
 
@@ -46,8 +46,8 @@ Altopiano di Asiago: in che anno?
 > ±5, prima del 1900 ±25
 - Nasce la Reggenza dei Sette Comuni = 1310
 - Finisce la Reggenza = 1807
-- Campana di Piazza Campana = 1280
-- Finita la Calà del Sasso = 1383
+- Campana di Piazza Campana = 1388
+- Costruita la Calà del Sasso = 1398
 - Fondato l'Osservatorio = 1942
 - Primo arrivo del Giro d'Italia ad Asiago = 1930
 - Primo Festivalbar = 1964
@@ -56,7 +56,7 @@ Altopiano di Asiago: in che anno?
 - Chiude il trenino di Asiago = 1958
 
 Altopiano di Asiago: è vero?
-- Qui c'è la campana più antica del Veneto = Vero
+- Qui c'è una delle campane più antiche del Veneto = Vero
 - La cima più alta è l'Ortigara = Falso
 - A Stoccareddo quasi tutti si chiamano Baù = Vero
 - Il record di freddo ad Asiago è -20 °C = Falso
@@ -83,7 +83,7 @@ Padova: di chi è l'opera?
 
 Padova: in che anno?
 > ±5, prima del 1900 ±25
-- Cantiere del Palazzo della Ragione = 1172
+- Costruito il Palazzo della Ragione = 1218
 - Consacrato il Battistero = 1281
 - Giotto finisce gli Scrovegni = 1305
 - Donatello fonde il Gattamelata = 1453
