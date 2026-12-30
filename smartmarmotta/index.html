@@ -68,7 +68,7 @@ button:active{transform:translateY(1px)}
 <style>
 #play{max-width:1100px;margin:auto;min-height:100%;display:flex;flex-direction:column;gap:10px}
 #testa{background:var(--noce);color:#fff;padding:4px 12px 12px;box-shadow:0 4px 0 #1e0d04}
-#bar{display:flex;align-items:center;gap:2px;font-size:16px}#bar b{flex:1;padding-left:4px;font-size:18px}#bar button{min-height:44px;font-size:16px}
+#bar{display:flex;align-items:center;gap:2px;font-size:16px}#bar b{flex:1;padding-left:4px;font-size:18px;line-height:1.15}#bar small{display:block;font-size:14px;font-weight:600}#deck small{flex-basis:100%;font-size:15px}#da{width:84px;height:52px;border:3px solid var(--legno);border-radius:12px;background:#fff;padding:0 8px;font-size:18px;text-align:center}#bar button{min-height:44px;font-size:16px}
 #testa :focus-visible{outline-color:#fff}
 #score{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .sc{background:var(--neve);color:var(--ink);border-radius:10px;padding:5px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;border:4px solid transparent}
@@ -106,18 +106,60 @@ dialog{border:0;border-radius:16px;border-top:10px solid var(--legno);padding:20
 dialog::backdrop{background:#1e0d04b3}dialog ol{padding-left:22px;display:grid;gap:8px;margin:14px 0 18px}
 </style>
 <main id="end" hidden></main>
-<dialog id="rules" aria-labelledby="rt"><h2 id="rt">Come si gioca</h2><ol>
-<li>Il mazzo ha sempre lo stesso ordine: una nuova partita continua dalla carta dopo l'ultima giocata.</li>
-<li>Ogni turno ha una domanda e dieci elementi. Inizia ogni volta una squadra diversa.</li>
-<li>Quando tocca a voi, scegliete un cerchio nero, dite la risposta ad alta voce e scopritela.</li>
-<li>Giusta: un punto provvisorio, poi tocca alla squadra dopo.</li>
-<li>Se la risposta è un anno, vale anche se ci andate vicino: il margine è scritto sulla carta.</li>
-<li>Sbagliata: perdete i punti di questo turno e ne uscite. Il totale non si tocca.</li>
-<li>Se non siete più sicuri, fermatevi: i punti sono salvi e gli altri continuano.</li>
-<li>Il turno finisce quando nessuna squadra è più in gioco o i cerchi sono tutti scoperti.</li>
-</ol><button data-a="close">Ho capito</button></dialog>
+<dialog id="rules" aria-labelledby="rt"><h2 id="rt" tabindex="-1" autofocus>Regolamento</h2>
+<p class="occhio">Da 2 a 4 squadre. Una baita, un telefono, dieci piastre bollenti.</p>
+<h3>Scopo del gioco</h3>
+<p>Rispondete a più domande che potete e fermatevi un attimo prima di sbagliare. Vince la squadra con più punti a fine partita.</p>
+<h3>Nella scatola</h3>
+<p>Un mazzo di carte numerate, sempre nello stesso ordine. Ogni carta ha una domanda al centro, dieci elementi attorno e dieci cerchi neri che coprono le risposte.</p>
+<h3>Preparazione</h3>
+<ol>
+<li>Dividetevi in squadre e scegliete i nomi.</li>
+<li>Decidete quando finisce la partita: a un traguardo di punti, oppure quando volete voi.</li>
+<li>Scegliete da quale carta cominciare. Di solito è quella dopo l'ultima già giocata.</li>
+<li>Mettete il telefono in mezzo al tavolo.</li>
+</ol>
+<h3>Quando tocca a voi</h3>
+<p>Ogni carta è un turno. Le squadre si alternano, una risposta alla volta. Quando tocca a voi, scegliete una di queste due azioni.</p>
+<p><b>Rispondete.</b> Toccate un cerchio nero, dite la risposta ad alta voce e solo dopo scopritela.</p>
+<ul>
+<li><b>Giusta:</b> guadagnate 1 punto, ancora da salvare. Ora tocca alla squadra dopo.</li>
+<li><b>Sbagliata:</b> perdete i punti di questa carta e siete fuori fino alla prossima. I punti delle carte precedenti restano vostri.</li>
+</ul>
+<p><b>Vi fermate.</b> Mettete al sicuro i punti fatti su questa carta. Non giocate più fino alla prossima, ma gli altri possono continuare.</p>
+<h3>Fine del turno</h3>
+<p>La carta finisce quando tutte le squadre sono fuori o si sono fermate, oppure quando i dieci cerchi sono scoperti. In quel caso chi è ancora in gioco salva i suoi punti. Si passa alla carta dopo e comincia un'altra squadra.</p>
+<h3>Esempio</h3>
+<div class="es"><p>Giocano le Marmotte e i Camosci. La carta chiede: "Qual è la capitale?"</p>
+<p>Le <b>Marmotte</b> scelgono Francia e dicono "Parigi". Giusta: 1 punto da salvare.</p>
+<p>I <b>Camosci</b> scelgono Spagna e dicono "Madrid". Giusta: 1 punto da salvare.</p>
+<p>Le <b>Marmotte</b> scelgono Italia e dicono "Roma". Giusta: ora hanno 2 punti da salvare.</p>
+<p>I <b>Camosci</b> rischiano con il Brasile e dicono "Rio de Janeiro". Sbagliata: perdono il loro punto e sono fuori.</p>
+<p>Le <b>Marmotte</b> sono rimaste sole. Possono continuare, ma non sono più sicure e si fermano: 2 punti in cassaforte.</p></div>
+<h3>Carte speciali</h3>
+<ul>
+<li><b>Vero o falso:</b> toccate Vero o Falso, e il gioco vi corregge da solo.</li>
+<li><b>Anni:</b> basta andarci vicino. Il margine è scritto sulla carta.</li>
+</ul>
+<h3>Casi dubbi</h3>
+<ul>
+<li>Vale la prima risposta detta ad alta voce a nome della squadra.</li>
+<li>Per le persone basta il cognome.</li>
+<li>Valgono i sinonimi e gli altri nomi della stessa cosa: "Olanda" va bene per "Paesi Bassi".</li>
+<li>Se non siete d'accordo, decidono le squadre avversarie. Se avete toccato il tasto sbagliato, usate "Annulla".</li>
+<li>Vietato cercare in rete. La marmotta vi vede.</li>
+</ul>
+<h3>Consigli della marmotta</h3>
+<ul>
+<li>Le risposte facili finiscono presto: prendetele prima degli altri.</li>
+<li>Su ogni carta ce ne sono alcune per veri esperti. Se restano solo quelle, forse è ora di fermarsi.</li>
+<li>Se gli altri sono già fuori, nessuno vi mette fretta: tentate solo se ne vale la pena.</li>
+</ul>
+<h3>Fine della partita</h3>
+<p>Al traguardo, o quando decidete di chiudere, guardate la classifica. Segnatevi il numero dell'ultima carta: la prossima volta ripartite da lì. Per sospendere e riprendere con gli stessi punti, toccate "Salva" e copiate il codice partita.</p>
+<button data-a="close">Si gioca!</button></dialog>
 <style>
-dialog p{margin:10px 0}.col{display:grid;gap:10px;margin-top:14px}dialog .w{border:3px solid;box-shadow:none}
+dialog p{margin:10px 0}#rules h3{margin:20px 0 6px;font-size:20px;color:var(--rosso)}#rules p{margin:6px 0}#rules ol,#rules ul{padding-left:22px;display:grid;gap:6px;margin:6px 0}#rules h2{outline:0}#rules .occhio{font-weight:700}#rules .es{background:var(--neve);border-left:6px solid var(--legno);border-radius:8px;padding:8px 14px}#rules button{margin-top:18px}.col{display:grid;gap:10px;margin-top:14px}dialog .w{border:3px solid;box-shadow:none}
 textarea{width:100%;height:112px;border:3px solid var(--ink);border-radius:16px;padding:10px;font:500 16px/1.3 ui-monospace,monospace;resize:none;word-break:break-all;background:#fff;color:inherit}
 </style>
 <dialog id="menu" aria-labelledby="mt"><h2 id="mt">Partita in pausa</h2><p id="conta"></p><div class="col"><button data-a="close">Continua a giocare</button><button class="w" data-a="code">Codice partita</button><button class="w" data-a="rules">Come si gioca</button><button class="w" data-a="finish">Chiudi e vai alla classifica</button></div></dialog>
@@ -147,7 +189,7 @@ function parse(txt){
 const COL=['#2c4f9e','#2f6b3c','#8a2b6a','#a04508'],POS=['1/1','1/2','1/3','2/3','3/3','4/3','4/2','4/1','3/1','2/1'],KEY='dieci-tondi-sito-1';
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const pt=n=>n===1?'1 punto':n+' punti';
-let S={phase:'setup',teams:[{n:'',tot:0},{n:'',tot:0}],target:0,used:[]},hist=[],fresh=-1,sure=false;
+let S={phase:'setup',teams:[{n:'',tot:0},{n:'',tot:0}],target:0,used:[]},hist=[],fresh=-1,da=0;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,hist}))}catch(e){}};
 const mark=()=>{hist.push(JSON.stringify(S));if(hist.length>15)hist.shift()};
 
@@ -160,7 +202,9 @@ function draw(){ // la prima carta non ancora giocata, anche nelle partite prece
   if(k===undefined){S.used=[];k=o[0]}
   S.qi=k;S.used.push(k);
 }
-const played=()=>keys().filter(k=>S.used.includes(k)).length;
+const carta=()=>order().indexOf(S.qi)+1;
+const prossima=()=>order().findIndex(k=>!S.used.includes(k))+1||1; // numero della prima carta non giocata
+const scelta=()=>{const v=Math.floor(+$('da')?.value);return v>=1&&v<=keys().length?v:0};
 function newRound(){
   S.round++;S.starter=(S.round-1)%S.teams.length;S.turn=S.starter;
   S.cells=Array(10).fill(null);S.run=S.teams.map(()=>0);S.st=S.teams.map(()=>'in');S.sel=-1;S.shown=false;S.over=false;
@@ -180,11 +224,10 @@ function judge(ok){
 function won(){const m=Math.max(...S.teams.map(t=>t.tot));return S.target&&m>=S.target&&S.teams.filter(t=>t.tot===m).length===1}
 
 const act={
-  rules(){act.close();$('rules').showModal()},menu(){$('conta').textContent=`Carte giocate dal mazzo: ${played()} su ${keys().length}.`;$('menu').showModal()},
+  rules(){act.close();$('rules').showModal()},menu(){$('conta').textContent=`Siete alla carta ${carta()} di ${keys().length}.`;$('menu').showModal()},
   code(){act.close();$('out').value=encode();$('msg').textContent='';$('share').hidden=!SITE||!navigator.share;$('code').showModal()},
   load(){act.close();$('in').value='';preview();$('load').showModal()},
   resume(){S.phase='play'},
-  reset(){if(sure)S.used=[];sure=!sure},
   close(){document.querySelectorAll('dialog[open]').forEach(d=>d.close())},
   finish(){act.close();S.phase='end'},
   pick(i){if(S.over||S.shown||S.cells[i])return;S.sel=S.sel===+i?-1:+i},
@@ -200,24 +243,28 @@ const act={
   del(i){S.teams.splice(i,1)}
 };
 document.addEventListener('click',e=>{
-  const b=e.target.closest('[data-a]');if(b?.dataset.a!=='reset')sure=false;if(!b)return;
+  const b=e.target.closest('[data-a]');if(!b)return;
   act[b.dataset.a](b.dataset.v);
   if(!['rules','menu','close','code','load'].includes(b.dataset.a))render(b.dataset.a);
 });
 
 function names(){
   $('names').innerHTML=S.teams.map((t,i)=>`<div class="team" style="--t:${COL[i]}"><i></i><input id="n${i}" maxlength="20" autocomplete="off" aria-label="Nome della squadra ${i+1}" placeholder="Nome squadra ${i+1}" value="${esc(t.n)}">${S.teams.length>2?`<button type="button" class="l" data-a="del" data-v="${i}" aria-label="Togli la squadra ${i+1}">Togli</button>`:''}</div>`).join('');
-  const p=played(),n=keys().length;
-  $('deck').innerHTML=!n?'':`<span>${p===0?`Mazzo nuovo: ${n} carte.`:p>=n?'Mazzo finito: si riparte dalla prima carta.':`Mazzo: ${p} carte giocate su ${n}, si continua dalla prossima.`}</span>${p?`<button type="button" class="l" data-a="reset">${sure?'Sicuri? Toccate ancora':'Ricomincia dalla prima carta'}</button>`:''}`;
+  const n=keys().length,p=prossima();
+  $('deck').innerHTML=!n?'':`<label for="da">Si comincia dalla carta numero</label><input id="da" type="number" inputmode="numeric" min="1" max="${n}" value="${da||p}" aria-describedby="dan"><span>di ${n}</span><small id="dan">${p>1?`La prossima da giocare è la ${p}. Per ricominciare il mazzo scrivete 1.`:'Il mazzo ha sempre lo stesso ordine: segnatevi il numero a fine partita.'}</small>`;
   $('add').hidden=S.teams.length>=4;$('target').value=S.target;
 }
+$('deck').addEventListener('input',e=>{da=e.target.value;$('err').textContent=''});
 $('names').addEventListener('input',e=>{S.teams[+e.target.id.slice(1)].n=e.target.value;$('err').textContent='';save()});
 $('target').addEventListener('change',e=>{S.target=+e.target.value;save()});
 $('add').addEventListener('click',()=>{S.teams.push({n:'',tot:0});render();$('n'+(S.teams.length-1)).focus()});
 $('form').addEventListener('submit',e=>{
   e.preventDefault();const i=S.teams.findIndex(t=>!t.n.trim());
   if(i>=0){$('err').textContent='Date un nome a ogni squadra.';$('n'+i).focus();return}
-  document.activeElement?.blur();S.teams.forEach(t=>t.n=t.n.trim());act.again();render('next');
+  document.activeElement?.blur();const c=scelta();
+  if(!c){$('err').textContent=`Scegliete una carta da 1 a ${keys().length}.`;$('da').focus();return}
+  if(c!==prossima())S.used=order().slice(0,c-1);
+  da=0;S.teams.forEach(t=>t.n=t.n.trim());act.again();render('next');
 });
 
 const anni=k=>'±'+k+(k===1?' anno':' anni');
@@ -244,11 +291,11 @@ function render(why){
   if(S.phase==='setup')return names();
   if(S.phase==='end'){
     const r=S.teams.map((t,i)=>({...t,i})).sort((a,b)=>b.tot-a.tot),top=r.filter(t=>t.tot===r[0].tot);
-    $('end').innerHTML=`<svg aria-hidden="true"><use href="#mar"/></svg><h1>${top.length>1?'Pareggio!':'Vince '+esc(top[0].n)+'!'}</h1>`+r.map(t=>`<div class="fin" style="--t:${COL[t.i]}"><span>${esc(t.n)}</span><div style="width:${r[0].tot?t.tot/r[0].tot*100:0}%">${t.tot}</div></div>`).join('')+`<div class="row">${won()?'':'<button data-a="resume">Continua la partita</button><button class="w" data-a="code">Codice partita</button>'}<button ${won()?'':'class="w" '}data-a="again">Rivincita</button><button class="w" data-a="setup">Cambia squadre</button></div>`;
+    $('end').innerHTML=`<svg aria-hidden="true"><use href="#mar"/></svg><h1>${top.length>1?'Pareggio!':'Vince '+esc(top[0].n)+'!'}</h1>`+r.map(t=>`<div class="fin" style="--t:${COL[t.i]}"><span>${esc(t.n)}</span><div style="width:${r[0].tot?t.tot/r[0].tot*100:0}%">${t.tot}</div></div>`).join('')+(keys().length?`<p>Siete arrivati alla carta <b>${carta()}</b> di ${keys().length}. La prossima partita comincia dalla ${prossima()}, o da quella che scegliete.</p>`:'')+`<div class="row">${won()?'':'<button data-a="resume">Continua la partita</button><button class="w" data-a="code">Codice partita</button>'}<button ${won()?'':'class="w" '}data-a="again">Rivincita</button><button class="w" data-a="setup">Cambia squadre</button></div>`;
     return;
   }
   const q=Q[S.qi],vf={V:'Vero',F:'Falso'};
-  $('bar').innerHTML=`<b>Turno ${S.round}</b>${S.cells.some(Boolean)||S.shown||S.over||S.st.some(x=>x!=='in')?'':'<button class="l" data-a="skip">Salta</button>'}${hist.length?'<button class="l" data-a="undo">Annulla</button>':''}<button class="l" data-a="code">Salva</button><button class="l" data-a="menu">Menu</button>`;
+  $('bar').innerHTML=`<b>Turno ${S.round}<small>Carta ${carta()}</small></b>${S.cells.some(Boolean)||S.shown||S.over||S.st.some(x=>x!=='in')?'':'<button class="l" data-a="skip">Salta</button>'}${hist.length?'<button class="l" data-a="undo">Annulla</button>':''}<button class="l" data-a="code">Salva</button><button class="l" data-a="menu">Menu</button>`;
   $('score').innerHTML=S.teams.map((t,i)=>`<div class="sc ${!S.over&&i===S.turn?'on':''}" style="--t:${COL[i]}"><span>${esc(t.n)}</span><strong aria-label="Totale ${t.tot}">${t.tot}</strong><small>${S.over?'+'+S.run[i]+' in questo turno':S.st[i]==='out'?'Fuori, punti persi':S.st[i]==='stop'?'Ferma, +'+S.run[i]+' al sicuro':'+'+S.run[i]+' da salvare'}</small></div>`).join('');
   $('board').innerHTML=`<div id="q">${esc(q.q)}${margTxt(q.m)}</div>`+q.e.map(([n,a],i)=>{
     const c=S.cells[i],open=c||S.over||(S.shown&&S.sel===i),A=vf[q.vf?a:'']||a;

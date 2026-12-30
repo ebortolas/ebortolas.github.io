@@ -1389,7 +1389,7 @@ Quanto vale in cifre?
 
 Quanti anni di nozze?
 - Carta = 1
-- Platino = 75
+- Smeraldo = 55
 - Stagno = 10
 - Corallo = 35
 - Zaffiro = 45
