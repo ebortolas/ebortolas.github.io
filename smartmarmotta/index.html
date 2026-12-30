@@ -193,10 +193,10 @@ let S={phase:'setup',teams:[{n:'',tot:0},{n:'',tot:0}],target:0,used:[]},hist=[]
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,hist}))}catch(e){}};
 const mark=()=>{hist.push(JSON.stringify(S));if(hist.length>15)hist.shift()};
 
-// Come un mazzo vero: mescolato una volta sola, ordine uguale per tutti i telefoni e per tutte le partite.
-// L'ordine dipende dal testo della domanda, quindi aggiungerne altre non sposta quelle già presenti.
-const MAZZO=20505;
-function order(){const p=k=>{let h=2166136261;for(const c of new TextEncoder().encode(MAZZO+Q[k].q.replace(/\u00ad/g,'')))h=Math.imul(h^c,16777619)>>>0;return h};return keys().map(k=>[p(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+// Ordine fisso del mazzo: ogni numero è l'impronta del testo di una domanda. I temi sono distanziati apposta.
+// Le domande nuove o con il testo cambiato vanno in fondo, così i numeri delle altre carte restano gli stessi.
+const ORDINE='f9950abb6f871c7a870a1f83dfd183ed539f65b325c6a24f95fdce3f25e851bdcde4d3cc347cb5697a7d53c8674e952861a272ef5c1f4b1a8e720e197f4314814e93df119390b14956c74dbafff508bff82ee11c07abf9efc693595639d23aa779e4450fdfc1f5d1f48e20ce29f2baf4abe68fe205125e9c861571fc26f2b98f7d146348a63cabff95ed66e311169ee4dac0ef659c2e8eba39a8d4557679e3df58236aea43e8a163e602b53f00d75531d39f50d6aece3187919cf7f791f2ea1e680916cd1761c5c81aa9441e45e786e9f2686577f1f4871ff674b3ae69e97ef7fa3d8ecc9a799b5bdabc2a63e3a2268b4fb24cb0d76ba8c0be58f0102bc77c4a4f39f7e316e1967442b5e5d4f3403e41c94e5af2584b8cd5d9a9d04232010341ed80eb34f2d843ab12fd62d1ca39fda5e6c08096aa8c078560fc17a7cabe7874f79b259a5a6b87301171760674427155b094cc01ef58002ba3ff2bc918c384e0ed3aa28488329ae1a10a2dbd9783bb5891173d335288955181794172ee496fe28fad03fbee89316e019fabcd24c29b14'.match(/..../g).map(x=>parseInt(x,16));
+function order(){const p=k=>{const h=qh(k),i=ORDINE.indexOf(h);return i<0?ORDINE.length+h:i};return keys().map(k=>[p(k),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
 function draw(){ // la prima carta non ancora giocata, anche nelle partite precedenti; finito il mazzo, si riparte dalla prima
   const o=order();let k=o.find(k=>!S.used.includes(k));
   if(k===undefined){S.used=[];k=o[0]}
