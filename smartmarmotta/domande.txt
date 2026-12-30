@@ -18,17 +18,17 @@ Per il vero o falso scrivete Vero o Falso come risposta in tutte e 10 le righe.
 - Folgaria = Falso
 - Roana = Vero
 
-Che cosa vuol dire in cimbro?
-- Bischofarn = Vescovi
-- Maano = Luna
-- Balde = Bosco
-- Vüchtzane = Quindici
-- Schbanz = Coda
-- Zboa = Due
-- Sibane = Sette
-- Guatn abas = Buonasera
-- Guatn mòrgan = Buongiorno
-- Bia steasto? = Come stai?
+Dalle parti di Asiago: che cos'è?
+- Asiago d'allevo = Formaggio stagionato
+- Grande Rogazione = Processione
+- Strafexpedition = Offensiva austriaca del 1916
+- Il Leiten = Colle del Sacrario militare
+- Ghelpach = Torrente
+- Storia di Tönle = Romanzo di Rigoni Stern
+- Kranebet = Liquore al ginepro
+- Bostel di Rotzo = Villaggio preistorico
+- Tanzerloch = Voragine
+- Altar Knotto = Grande masso
 
 Che paese è, in cimbro?
 - Slege = Asiago
